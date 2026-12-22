@@ -1,0 +1,15 @@
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+
+# RStudio / Positron
+.Rproj.user/
+.positron/
+
+# OS
+.DS_Store
+
+# Large or private data: list specific paths here, e.g.
+# projects/002-my-topic/data/raw/
