@@ -6,6 +6,7 @@ library(ggplot2)
 library(dplyr)
 
 source(here::here("R", "theme_vi.R"))
+# vi_style("card")  # optional: "paper" (default), "card", "navy", "neutral"
 
 project <- "NNN-short-slug"  # must match this folder's name
 data_dir <- here::here("projects", project, "data")

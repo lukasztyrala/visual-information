@@ -41,7 +41,7 @@ p1 <- ggplot(cars, aes(displ, hwy)) +
     data = filter(cars, is_2seater),
     position = position_jitter(width = 0.04, height = 0.25, seed = 1),
     shape = 21, size = vi_mark$point + 0.6, stroke = vi_mark$ring,
-    fill = vi_pal[["blue"]], colour = vi_ink$surface
+    fill = vi_ink$accent, colour = vi_ink$surface
   ) +
   annotate(
     "text", x = 6.1, y = 29.2, hjust = 0.5, vjust = 0, lineheight = 0.95,
@@ -55,7 +55,7 @@ p1 <- ggplot(cars, aes(displ, hwy)) +
   scale_y_continuous(breaks = seq(10, 45, 5), limits = c(10, 45)) +
   labs(
     title = "Bigger engines go fewer miles per gallon, except the Corvette",
-    subtitle = "Highway fuel economy by engine displacement, 234 model variants from 1999 and 2008",
+    subtitle = "Highway fuel economy by engine size, 234 model variants, 1999 and 2008",
     x = "Engine displacement", y = "Highway miles per gallon",
     caption = paste(source_note, "Points are jittered slightly so identical models stay visible.")
   ) +
@@ -72,7 +72,7 @@ by_class <- cars |>
          row_label = fct_reorder(row_label, hwy))
 
 p2 <- ggplot(by_class, aes(hwy, row_label)) +
-  geom_col(width = vi_mark$bar_width, fill = vi_pal[["blue"]]) +
+  geom_col(width = vi_mark$bar_width, fill = vi_pal[[1]]) +
   geom_text(aes(label = sprintf("%.1f", hwy)), hjust = 0, nudge_x = 0.4,
             size = 3.8, colour = vi_ink$text) +
   geom_vline(xintercept = 0, colour = vi_ink$axis, linewidth = vi_mark$hairline) +
@@ -105,7 +105,7 @@ by_maker <- mutate(by_maker, manufacturer = factor(manufacturer, levels = maker_
 spans <- pivot_wider(by_maker, names_from = year, values_from = hwy, names_prefix = "y")
 n_improved <- sum(spans$y2008 > spans$y1999)
 
-year_colours <- c("1999" = vi_seq[["250"]], "2008" = vi_seq[["550"]])
+year_colours <- c("1999" = vi_seq[["300"]], "2008" = vi_seq[["600"]])
 
 p3 <- ggplot(by_maker, aes(hwy, manufacturer)) +
   geom_segment(
@@ -119,10 +119,10 @@ p3 <- ggplot(by_maker, aes(hwy, manufacturer)) +
   labs(
     title = sprintf("%d of %d manufacturers improved highway fuel economy by 2008",
                     n_improved, nrow(spans)),
-    subtitle = "Average highway miles per gallon across each manufacturer's models, 1999 and 2008",
+    subtitle = "Average highway mpg across each manufacturer's models, 1999 and 2008",
     x = "Highway miles per gallon", y = NULL,
     caption = paste(source_note,
-                    "Unweighted model averages.\nLand Rover, Lincoln and Mercury have only 1-2 models per year.")
+                    "Unweighted model averages. Land Rover, Lincoln and Mercury have only 1-2 models per year.")
   ) +
   theme_vi(grid = "x") +
   theme(axis.text.y = element_text(colour = vi_ink$text),

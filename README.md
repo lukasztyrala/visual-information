@@ -13,9 +13,14 @@ script that produces its charts, and a README that shows them.
 ```
 .
 ├── PROJECTS.md            # index of every project
+├── STYLE.md               # style templates, colour tokens, font, footer
 ├── CLAUDE.md              # conventions for AI coding agents
 ├── R/
-│   └── theme_vi.R         # shared theme, colour palette, save helper
+│   ├── theme_vi.R         # shared theme, palettes, footer, save helper
+│   ├── style_preview.R    # renders docs/styles/*.png
+│   └── packages.R         # package toolkit (keeps renv.lock complete)
+├── fonts/                 # iA Writer Quattro (SIL OFL), used by all charts
+├── docs/styles/           # style preview images
 ├── _template/             # copy this to start a new project
 ├── projects/
 │   └── NNN-short-slug/
@@ -40,7 +45,8 @@ Rscript -e 'renv::restore()'
 Opening R in the repository root activates [renv](https://rstudio.github.io/renv/)
 automatically through `.Rprofile`. If renv isn't installed yet, it installs itself
 first. `renv::restore()` installs the exact package versions recorded in
-`renv.lock`.
+`renv.lock`. The chart font ships in `fonts/`, so there's nothing else to
+install.
 
 ## Run a project
 
@@ -59,22 +65,47 @@ Each script writes its PNGs to its project's `output/` folder.
    cp -R _template projects/002-my-topic
    ```
 2. In `analysis.R`, set `project <- "002-my-topic"`, then write the analysis.
-3. If you use a new package: `renv::install("pkg")`, then `renv::snapshot()`.
+3. If you use a package that isn't in the toolkit: `renv::install("pkg")`, add
+   it to `R/packages.R`, then `renv::snapshot()`.
 4. Run the script and check the images in `output/`.
 5. Fill in the project's `README.md` and embed the charts.
 6. Add a row to [PROJECTS.md](PROJECTS.md).
 
-## Shared style
+## Style
 
-All charts source [`R/theme_vi.R`](R/theme_vi.R), which provides:
+All charts source [`R/theme_vi.R`](R/theme_vi.R). It is built on the colour
+tokens of [lukasztyrala.pl](https://lukasztyrala.pl/) and set in iA Writer
+Quattro. Details are in [STYLE.md](STYLE.md).
 
-- `theme_vi()`: a clean theme with hairline gridlines, left-aligned titles, and
-  grey secondary text
-- `vi_pal`: eight categorical colours, always used in the same order
-- `vi_seq`, `vi_div`: one-hue sequential and blue–red diverging palettes, with
-  scales `scale_fill_vi()`, `scale_fill_vi_seq()`, `scale_fill_vi_div()`
-- `vi_ink`, `vi_mark`: text colours and mark sizes
-- `save_vi()`: PNG export through ragg at 1600 × 1000 px by default
+- **Four templates:** `paper` (default, the website look), `card` (white),
+  `navy` (dark) and `neutral` (brand-free, 8 colours). Switch with
+  `vi_style("navy")`.
+- **Theme:** `theme_vi()` sets the background, text, gridlines, the font for
+  geom text, and default palettes for any `colour`/`fill` mapping.
+  `theme_vi_map()` is the version for maps.
+- **Palettes:** `vi_pal` (categorical), `vi_seq` (sequential) and `vi_div`
+  (diverging). All were checked for colour-blind safety, with scales such as
+  `scale_fill_vi()`, `scale_fill_vi_seq()` and `scale_fill_vi_div()`.
+- **Export:** `save_vi()` writes a ragg PNG with the footer *lukasztyrala.pl ·
+  github.com/lukasztyrala/visual-information* under every chart.
 
-The palette was checked for colour-blind safety. Chart rules are listed in
-[CLAUDE.md](CLAUDE.md#chart-rules).
+![paper style preview](docs/styles/paper.png)
+
+## Package toolkit
+
+These are pinned in `renv.lock` and listed with notes in
+[`R/packages.R`](R/packages.R).
+
+| Purpose | Packages |
+|---------|----------|
+| Core | ggplot2, dplyr, tidyr, forcats, scales, ragg, systemfonts, here |
+| ggplot extensions | patchwork, ggrepel, ggtext, ggforce, ggridges, ggbeeswarm, gghighlight, ggdist, geomtextpath, ggfittext |
+| Data import and cleaning | readr, readxl, janitor, lubridate |
+| Maps and OpenStreetMap | sf, rnaturalearth, rnaturalearthdata, osmdata, osmextract, maptiles, terra, tidyterra, ggspatial, prettymapr, rosm |
+| Animation | gganimate, gifski |
+| Interactive (HTML) | ggiraph, plotly, htmlwidgets |
+
+---
+
+<sub>Charts and code by [lukasztyrala.pl](https://lukasztyrala.pl/) ·
+[github.com/lukasztyrala/visual-information](https://github.com/lukasztyrala/visual-information)</sub>

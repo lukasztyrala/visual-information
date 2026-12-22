@@ -26,3 +26,9 @@ Rscript projects/NNN-short-slug/analysis.R
 ## Notes
 
 - Caveats, data cleaning decisions, things to revisit.
+
+---
+
+<sub>Part of [visual-information](https://github.com/lukasztyrala/visual-information),
+data visualization projects by [lukasztyrala.pl](https://lukasztyrala.pl/).
+Source: [`projects/NNN-short-slug`](https://github.com/lukasztyrala/visual-information/tree/main/projects/NNN-short-slug).</sub>

@@ -49,3 +49,9 @@ Rscript projects/001-fuel-economy/analysis.R
   their changes are noisy.
 - The scatter plot jitters points slightly so that identical variants don't hide
   each other.
+
+---
+
+<sub>Part of [visual-information](https://github.com/lukasztyrala/visual-information),
+data visualization projects by [lukasztyrala.pl](https://lukasztyrala.pl/).
+Source: [`projects/001-fuel-economy`](https://github.com/lukasztyrala/visual-information/tree/main/projects/001-fuel-economy).</sub>
