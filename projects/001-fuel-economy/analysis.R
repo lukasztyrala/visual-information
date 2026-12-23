@@ -45,7 +45,7 @@ p1 <- ggplot(cars, aes(displ, hwy)) +
   ) +
   annotate(
     "text", x = 6.35, y = 28, hjust = 0.5, vjust = 0, lineheight = 0.95,
-    label = "Corvette\n2-seater", size = 3.6, colour = vi_ink$text
+    label = "Corvette\n2-seater", colour = vi_ink$text
   ) +
   scale_x_continuous(
     breaks = 2:7, labels = function(x) paste0(x, " L"),
@@ -74,7 +74,7 @@ by_class <- cars |>
 p2 <- function(fmt) ggplot(by_class, aes(hwy, row_label)) +
   geom_col(width = if (fmt == "9x16") 0.3 else vi_mark$bar_width, fill = vi_pal[[1]]) +
   geom_text(aes(label = sprintf("%.1f", hwy)), hjust = 0, nudge_x = 0.4,
-            size = 3.8, colour = vi_ink$text) +
+            colour = vi_ink$text) +
   geom_vline(xintercept = 0, colour = vi_ink$axis, linewidth = vi_mark$hairline) +
   scale_x_continuous(expand = expansion(mult = c(0, if (fmt == "9x16") 0.2 else 0.08))) +
   labs(
@@ -85,7 +85,7 @@ p2 <- function(fmt) ggplot(by_class, aes(hwy, row_label)) +
   ) +
   theme_vi(grid = "none") +
   theme(axis.text.x = element_blank(),
-        axis.text.y = element_text(colour = vi_ink$text, size = rel(1)))
+        axis.text.y = element_text(colour = vi_ink$text))
 
 save_vi(p2, file.path(out_dir, "02-highway-mpg-by-class"))
 
@@ -127,8 +127,7 @@ p3 <- function(fmt) ggplot(by_maker, aes(hwy, manufacturer)) +
                     "and Mercury have only 1-2 models per year.")
   ) +
   theme_vi(grid = "x") +
-  theme(axis.text.y = element_text(colour = vi_ink$text),
-        legend.text = element_text(size = rel(1))) +
+  theme(axis.text.y = element_text(colour = vi_ink$text)) +
   if (fmt == "16x9") {
     theme(legend.position = "inside", legend.position.inside = c(1, 0),
           legend.justification.inside = c(1, 0), legend.direction = "horizontal")

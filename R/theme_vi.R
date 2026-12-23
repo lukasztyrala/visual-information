@@ -160,7 +160,7 @@ vi_style("paper")
 
 # ---- Theme ------------------------------------------------------------------
 
-theme_vi <- function(base_size = 12, base_family = vi_font, grid = c("y", "x", "both", "none")) {
+theme_vi <- function(base_size = 10, base_family = vi_font, grid = c("y", "x", "both", "none")) {
   grid <- match.arg(grid)
   hair <- ggplot2::element_line(colour = vi_ink$grid, linewidth = vi_mark$hairline)
   blank <- ggplot2::element_blank()
@@ -185,17 +185,18 @@ theme_vi <- function(base_size = 12, base_family = vi_font, grid = c("y", "x", "
       panel.background   = ggplot2::element_rect(fill = vi_ink$surface, colour = NA),
       text               = ggplot2::element_text(colour = vi_ink$text),
       # save_vi() wraps title, subtitle and caption to the image width.
-      plot.title         = ggplot2::element_text(size = ggplot2::rel(1.25), face = "bold",
+      plot.title         = ggplot2::element_text(size = ggplot2::rel(1.2), face = "bold",
                                                  lineheight = 1.1,
-                                                 margin = ggplot2::margin(b = 4)),
+                                                 margin = ggplot2::margin(b = 2)),
       plot.subtitle      = ggplot2::element_text(colour = vi_ink$secondary,
+                                                 size = ggplot2::rel(0.9),
                                                  lineheight = 1.2,
-                                                 margin = ggplot2::margin(b = 12)),
+                                                 margin = ggplot2::margin(b = 8)),
       # Sources and data details: small but readable.
       plot.caption       = ggplot2::element_text(colour = vi_ink$secondary,
-                                                 size = ggplot2::rel(0.67), hjust = 0,
+                                                 size = ggplot2::rel(0.65), hjust = 0,
                                                  lineheight = 1.25,
-                                                 margin = ggplot2::margin(t = 12)),
+                                                 margin = ggplot2::margin(t = 8)),
       plot.title.position   = "plot",
       plot.caption.position = "plot",
       axis.text          = ggplot2::element_text(colour = vi_ink$secondary),
@@ -213,13 +214,13 @@ theme_vi <- function(base_size = 12, base_family = vi_font, grid = c("y", "x", "
       legend.title       = ggplot2::element_text(colour = vi_ink$secondary),
       legend.text        = ggplot2::element_text(colour = vi_ink$secondary),
       legend.margin      = ggplot2::margin(0, 0, 0, 0),
-      plot.margin        = ggplot2::margin(16, 20, 8, 16)
+      plot.margin        = ggplot2::margin(12, 20, 6, 16)
     )
 }
 
 # Maps (geom_sf, basemap tiles): no axes, no graticule. With OpenStreetMap data
 # or tiles, credit "© OpenStreetMap contributors" in the caption.
-theme_vi_map <- function(base_size = 12, base_family = vi_font) {
+theme_vi_map <- function(base_size = 10, base_family = vi_font) {
   theme_vi(base_size = base_size, base_family = base_family, grid = "none") +
     ggplot2::theme(
       axis.text  = ggplot2::element_blank(),
@@ -257,6 +258,7 @@ vi_formats <- list(
   "9x16" = c(width = 1080, height = 1920)
 )
 vi_dpi <- 240
+vi_footer_height <- 0.22  # inches, below the plot
 
 # Greedy word wrap measured with the chart font, so text never runs off the image.
 .vi_wrap <- function(text, size, bold = FALSE, max_pt) {
@@ -267,7 +269,9 @@ vi_dpi <- 240
     cur <- ""
     for (w in words) {
       cand <- if (nzchar(cur)) paste(cur, w) else w
-      wd <- systemfonts::string_width(cand, family = vi_font, bold = bold, size = size)
+      # measured at 720 dpi: at 72 dpi glyph advances round and run short
+      wd <- systemfonts::string_width(cand, family = vi_font, size = size, res = 720,
+                                      weight = if (bold) "bold" else "normal") / 10
       if (nzchar(cur) && wd > max_pt) {
         lines <- c(lines, cur)
         cur <- w
@@ -283,15 +287,21 @@ vi_dpi <- 240
 
 # Wraps title, subtitle and caption of a ggplot or patchwork to max_pt.
 .vi_wrap_labels <- function(plot, max_pt) {
-  th <- tryCatch(ggplot2::complete_theme(plot$theme), error = function(e) theme_vi())
+  # A patchwork's title, subtitle and caption use the plot_annotation() theme.
+  src <- if (inherits(plot, "patchwork")) plot$patches$annotation$theme else plot$theme
+  th <- if (length(src)) {
+    tryCatch(ggplot2::complete_theme(src), error = function(e) theme_vi())
+  } else {
+    theme_vi()
+  }
   size_of <- function(el, fallback) {
     v <- tryCatch(ggplot2::calc_element(el, th)$size, error = function(e) NULL)
     if (is.numeric(v)) v else fallback
   }
   spec <- list(
-    title    = list(size = size_of("plot.title", 15), bold = TRUE),
-    subtitle = list(size = size_of("plot.subtitle", 12), bold = FALSE),
-    caption  = list(size = size_of("plot.caption", 8), bold = FALSE)
+    title    = list(size = size_of("plot.title", 12), bold = TRUE),
+    subtitle = list(size = size_of("plot.subtitle", 9), bold = FALSE),
+    caption  = list(size = size_of("plot.caption", 6.5), bold = FALSE)
   )
   if (inherits(plot, "patchwork")) {
     for (k in names(spec)) {
@@ -313,7 +323,7 @@ vi_dpi <- 240
 
 # Draws the footer band: a hairline rule, then ✏︎ website on the left and
 # ❋ repository on the right, small, in the style's footer ink.
-.vi_draw_footer <- function(left = 16, right = 20, size = 7.5) {
+.vi_draw_footer <- function(left = 16, right = 20, size = 6) {
   pad_l <- grid::unit(left, "pt")
   pad_r <- grid::unit(1, "npc") - grid::unit(right, "pt")
   gap <- grid::unit(size * 0.45, "pt")
@@ -349,7 +359,7 @@ vi_dpi <- 240
   }
   grid::grid.newpage()
   grid::pushViewport(grid::viewport(layout = grid::grid.layout(
-    2, 1, heights = grid::unit.c(grid::unit(1, "null"), grid::unit(0.3, "in"))
+    2, 1, heights = grid::unit.c(grid::unit(1, "null"), grid::unit(vi_footer_height, "in"))
   )))
   print(plot, vp = grid::viewport(layout.pos.row = 1, layout.pos.col = 1), newpage = FALSE)
   grid::pushViewport(grid::viewport(layout.pos.row = 2, layout.pos.col = 1))

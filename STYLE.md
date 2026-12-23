@@ -132,12 +132,12 @@ automatically.
 
 ## Text
 
-| Element | Size (base 12 pt) | Content |
+| Element | Size (base 10 pt) | Content |
 |---------|-------------------|---------|
-| Title | 15 pt bold | The finding, key information only: a few words |
-| Subtitle | 12 pt | What is plotted and the units; brief |
-| Caption | 8 pt | Sources and data details: small but readable |
-| Footer | 7.5 pt italic | Added by `save_vi()` |
+| Title | 12 pt bold | The finding, key information only: a few words |
+| Subtitle | 9 pt | What is plotted and the units; brief |
+| Caption | 6.5 pt | Sources and data details: small but readable |
+| Footer | 6 pt italic | Added by `save_vi()` |
 
 `save_vi()` wraps the title, subtitle and caption to the image width, so the
 same plot works in both formats. Short headers rarely need to wrap.
@@ -164,7 +164,7 @@ save_vi(p, file.path(out_dir, "02-name"))
 
 `save_vi()` draws a small footer under every PNG: a hairline rule, then
 **✏︎ lukasztyrala.pl** on the left and
-**❋ gh: lukasztyrala/visual-information** on the right, in 7.5 pt italic in
+**❋ gh: lukasztyrala/visual-information** on the right, in 6 pt italic in
 the style's footer ink. Project READMEs end with the same credit line. Use
 `save_vi(..., footer = FALSE)` only for images that are embedded somewhere
 that already credits the source.

@@ -61,7 +61,7 @@ preview <- function(style) {
       title = sprintf("vi_style(\"%s\")", style),
       caption = "Data: ggplot2 economics_long, faithfuld, mpg.",
       # inner plots already carry the side margins
-      theme = theme_vi(base_size = 12) + theme(plot.margin = margin(16, 0, 8, 0))
+      theme = theme_vi() + theme(plot.margin = margin(12, 0, 6, 0))
     )
   }
 
