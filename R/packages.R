@@ -43,6 +43,7 @@ if (FALSE) {
   library(ggspatial)     # annotation_map_tile(), scale bars, north arrows
   library(prettymapr)    # used by ggspatial for tile maps
   library(rosm)          # tile sources for ggspatial
+  library(lpSolve)       # assignment solver: place map insets near their points
 
   # Animation
   library(gganimate)     # animated ggplots

@@ -1,0 +1,2655 @@
+﻿OBJECTID,Rodzaj,Nawierzchnia
+1,inny,asfalt
+2,ciąg pieszo-rowerowy,asfalt
+3,ciąg pieszo-rowerowy,asfalt
+4,ciąg pieszo-rowerowy,asfalt
+5,droga rowerowa,asfalt
+6,ciąg pieszo-rowerowy,asfalt
+7,droga rowerowa,asfalt
+8,przejazd,asfalt
+9,ciąg pieszo-rowerowy,asfalt
+10,przejazd,asfalt
+11,ciąg pieszo-rowerowy,asfalt
+12,ciąg pieszo-rowerowy,asfalt
+13,ciąg pieszo-rowerowy,asfalt
+14,ciąg pieszo-rowerowy,asfalt
+15,droga rowerowa,asfalt
+16,inny,beton
+17,droga rowerowa,asfalt
+18,ciąg pieszo-rowerowy,asfalt
+19,przejazd,asfalt
+20,droga rowerowa,asfalt
+21,droga rowerowa,asfalt
+22,przejazd,asfalt
+23,ciąg pieszo-rowerowy,asfalt
+24,przejazd,asfalt
+25,droga rowerowa,asfalt
+26,przejazd,asfalt
+27,ciąg pieszo-rowerowy,asfalt
+28,przejazd,asfalt
+29,przejazd,asfalt
+30,droga rowerowa,asfalt
+31,droga rowerowa,asfalt
+32,droga rowerowa,asfalt
+33,przejazd,asfalt
+34,przejazd,asfalt
+35,przejazd,asfalt
+36,przejazd,asfalt
+37,droga rowerowa,asfalt
+38,droga rowerowa,asfalt
+39,droga rowerowa,asfalt
+40,ciąg pieszo-rowerowy,asfalt
+41,ciąg pieszo-rowerowy,asfalt
+43,ciąg pieszo-rowerowy,asfalt
+44,ciąg pieszo-rowerowy,asfalt
+45,ciąg pieszo-rowerowy,asfalt
+46,droga rowerowa,asfalt
+47,ciąg pieszo-rowerowy,asfalt
+48,kontrapas,asfalt
+49,przejazd,asfalt
+50,droga rowerowa,asfalt
+51,przejazd,asfalt
+52,ciąg pieszo-rowerowy,asfalt
+53,droga rowerowa,asfalt
+54,droga rowerowa,asfalt
+55,ciąg pieszo-rowerowy,asfalt
+56,droga rowerowa,asfalt
+57,droga rowerowa,asfalt
+58,droga rowerowa,asfalt
+59,droga rowerowa,asfalt
+60,droga rowerowa,asfalt
+61,droga rowerowa,asfalt
+62,ciąg pieszo-rowerowy,asfalt
+63,droga rowerowa,asfalt
+64,droga rowerowa,asfalt
+65,przejazd,asfalt
+66,droga rowerowa,asfalt
+67,droga rowerowa,asfalt
+68,przejazd,asfalt
+69,przejazd,asfalt
+70,droga rowerowa,asfalt
+71,ciąg pieszo-rowerowy,asfalt
+72,droga rowerowa,asfalt
+73,ciąg pieszo-rowerowy,asfalt
+74,ciąg pieszo-rowerowy,asfalt
+75,przejazd,asfalt
+76,przejazd,asfalt
+77,droga rowerowa,asfalt
+78,przejazd,asfalt
+79,ciąg pieszo-rowerowy,asfalt
+80,droga rowerowa,asfalt
+81,droga rowerowa,asfalt
+82,przejazd,asfalt
+83,ciąg pieszo-rowerowy,asfalt
+84,przejazd,asfalt
+85,przejazd,asfalt
+86,przejazd,asfalt
+87,droga rowerowa,asfalt
+88,droga rowerowa,asfalt
+89,droga rowerowa,asfalt
+90,ciąg pieszo-rowerowy,asfalt
+91,ciąg pieszo-rowerowy,asfalt
+92,przejazd,asfalt
+93,przejazd,asfalt
+94,przejazd,asfalt
+95,przejazd,asfalt
+96,ciąg pieszo-rowerowy,asfalt
+97,droga rowerowa,asfalt
+98,przejazd,asfalt
+99,przejazd,asfalt
+100,droga rowerowa,asfalt
+101,droga rowerowa,asfalt
+102,przejazd,asfalt
+103,ciąg pieszo-rowerowy,asfalt
+104,przejazd,asfalt
+105,droga rowerowa,asfalt
+106,przejazd,asfalt
+107,droga rowerowa,asfalt
+108,przejazd,asfalt
+109,droga rowerowa,asfalt
+110,inny,asfalt
+111,ciąg pieszo-rowerowy,asfalt
+112,ciąg pieszo-rowerowy,asfalt
+113,droga rowerowa,asfalt
+114,droga rowerowa,asfalt
+115,przejazd,asfalt
+116,przejazd,asfalt
+117,droga rowerowa,asfalt
+118,przejazd,asfalt
+119,droga rowerowa,asfalt
+120,droga rowerowa,asfalt
+121,ciąg pieszo-rowerowy,asfalt
+122,droga rowerowa,asfalt
+123,chodnik dopuszczony do ruchu rowerowego,asfalt
+124,ciąg pieszo-rowerowy,asfalt
+125,droga rowerowa,asfalt
+126,przejazd,asfalt
+127,droga rowerowa,asfalt
+128,przejazd,asfalt
+129,przejazd,asfalt
+130,droga rowerowa,asfalt
+131,droga rowerowa,asfalt
+132,droga rowerowa,asfalt
+133,ciąg pieszo-rowerowy,asfalt
+134,droga rowerowa,asfalt
+135,droga rowerowa,asfalt
+136,droga rowerowa,asfalt
+137,droga rowerowa,asfalt
+138,przejazd,asfalt
+139,droga rowerowa,asfalt
+141,przejazd,asfalt
+142,droga rowerowa,asfalt
+143,przejazd,asfalt
+144,droga rowerowa,asfalt
+145,ciąg pieszo-rowerowy,asfalt
+146,przejazd,asfalt
+147,droga rowerowa,asfalt
+148,droga rowerowa,asfalt
+149,droga rowerowa,asfalt
+150,ciąg pieszo-rowerowy,asfalt
+151,droga rowerowa,asfalt
+152,droga rowerowa,asfalt
+153,ciąg pieszo-rowerowy,asfalt
+154,ciąg pieszo-rowerowy,asfalt
+155,przejazd,asfalt
+156,droga rowerowa,asfalt
+157,droga rowerowa,asfalt
+158,ciąg pieszo-rowerowy,asfalt
+159,ciąg pieszo-rowerowy,asfalt
+160,przejazd,asfalt
+161,ciąg pieszo-rowerowy,asfalt
+162,przejazd,asfalt
+163,przejazd,asfalt
+164,droga rowerowa,asfalt
+165,przejazd,asfalt
+166,droga rowerowa,asfalt
+167,ciąg pieszo-rowerowy,asfalt
+168,droga rowerowa,asfalt
+169,przejazd,asfalt
+170,ciąg pieszo-rowerowy,asfalt
+171,przejazd,asfalt
+172,pas rowerowy,asfalt
+173,przejazd,asfalt
+174,ciąg pieszo-rowerowy,asfalt
+175,droga rowerowa,asfalt
+176,ciąg pieszo-rowerowy,asfalt
+177,przejazd,asfalt
+178,przejazd,asfalt
+179,przejazd,asfalt
+180,ciąg pieszo-rowerowy,asfalt
+181,ciąg pieszo-rowerowy,asfalt
+182,przejazd,asfalt
+183,przejazd,asfalt
+184,droga rowerowa,asfalt
+185,droga rowerowa,asfalt
+186,droga rowerowa,asfalt
+187,przejazd,asfalt
+188,przejazd,asfalt
+189,droga rowerowa,asfalt
+190,droga rowerowa,asfalt
+191,przejazd,asfalt
+192,przejazd,asfalt
+193,droga rowerowa,asfalt
+194,droga rowerowa,asfalt
+195,droga rowerowa,asfalt
+196,inny,asfalt
+197,ciąg pieszo-rowerowy,asfalt
+198,przejazd,asfalt
+199,droga rowerowa,asfalt
+200,ciąg pieszo-rowerowy,asfalt
+201,ciąg pieszo-rowerowy,asfalt
+202,droga rowerowa,asfalt
+203,przejazd,asfalt
+204,droga rowerowa,asfalt
+205,ciąg pieszo-rowerowy,asfalt
+206,ciąg pieszo-rowerowy,asfalt
+207,przejazd,asfalt
+208,przejazd,asfalt
+209,przejazd,asfalt
+210,droga rowerowa,asfalt
+211,ciąg pieszo-rowerowy,asfalt
+212,ciąg pieszo-rowerowy,asfalt
+213,ciąg pieszo-rowerowy,asfalt
+214,przejazd,asfalt
+215,przejazd,asfalt
+216,przejazd,asfalt
+217,przejazd,asfalt
+218,przejazd,asfalt
+219,droga rowerowa,asfalt
+220,przejazd,asfalt
+221,droga rowerowa,asfalt
+222,przejazd,asfalt
+224,ciąg pieszo-rowerowy,asfalt
+225,przejazd,asfalt
+226,przejazd,asfalt
+227,ciąg pieszo-rowerowy,asfalt
+228,droga rowerowa,asfalt
+229,droga rowerowa,asfalt
+230,droga rowerowa,asfalt
+231,ciąg pieszo-rowerowy,asfalt
+232,przejazd,asfalt
+233,przejazd,asfalt
+234,przejazd,asfalt
+235,droga rowerowa,asfalt
+236,przejazd,asfalt
+237,przejazd,asfalt
+238,droga rowerowa,asfalt
+239,droga rowerowa,asfalt
+240,droga rowerowa,asfalt
+241,przejazd,asfalt
+242,droga rowerowa,asfalt
+243,droga rowerowa,asfalt
+244,przejazd,asfalt
+245,droga rowerowa,asfalt
+246,ciąg pieszo-rowerowy,asfalt
+247,droga rowerowa,asfalt
+248,przejazd,asfalt
+249,przejazd,asfalt
+250,przejazd,asfalt
+251,droga rowerowa,asfalt
+252,droga rowerowa,asfalt
+253,przejazd,asfalt
+254,przejazd,asfalt
+255,przejazd,asfalt
+256,przejazd,asfalt
+257,ciąg pieszo-rowerowy,asfalt
+258,przejazd,asfalt
+259,droga rowerowa,asfalt
+260,droga rowerowa,asfalt
+261,ciąg pieszo-rowerowy,szuter
+262,droga rowerowa,asfalt
+263,ciąg pieszo-rowerowy,asfalt
+264,przejazd,asfalt
+265,droga rowerowa,asfalt
+266,przejazd,asfalt
+267,droga rowerowa,asfalt
+268,ciąg pieszo-rowerowy,asfalt
+269,ciąg pieszo-rowerowy,asfalt
+270,inny,asfalt
+271,przejazd,asfalt
+272,przejazd,asfalt
+273,droga rowerowa,asfalt
+274,droga rowerowa,asfalt
+275,ciąg pieszo-rowerowy,asfalt
+276,droga rowerowa,asfalt
+277,droga rowerowa,asfalt
+278,droga rowerowa,asfalt
+279,ciąg pieszo-rowerowy,asfalt
+280,przejazd,asfalt
+281,przejazd,alfalt
+282,przejazd,asfalt
+283,przejazd,asfalt
+284,przejazd,asfalt
+285,ciąg pieszo-rowerowy,asfalt
+286,droga rowerowa,asfalt
+287,droga rowerowa,asfalt
+288,ciąg pieszo-rowerowy,asfalt
+290,droga rowerowa,asfalt
+291,droga rowerowa,asfalt
+292,droga rowerowa,asfalt
+293,przejazd,asfalt
+294,ciąg pieszo-rowerowy,asfalt
+295,ciąg pieszo-rowerowy,asfalt
+296,ciąg pieszo-rowerowy,asfalt
+297,ciąg pieszo-rowerowy,asfalt
+298,droga rowerowa,asfalt
+299,droga rowerowa,asfalt
+300,droga rowerowa,asfalt
+301,droga rowerowa,asfalt
+302,ciąg pieszo-rowerowy,asfalt
+303,ciąg pieszo-rowerowy,asfalt
+304,ciąg pieszo-rowerowy,asfalt
+305,przejazd,asfalt
+306,ciąg pieszo-rowerowy,asfalt
+307,ciąg pieszo-rowerowy,asfalt
+308,ciąg pieszo-rowerowy,asfalt
+310,przejazd,asfalt
+311,ciąg pieszo-rowerowy,asfalt
+312,ciąg pieszo-rowerowy,asfalt
+313,przejazd,asfalt
+314,droga rowerowa,asfalt
+315,przejazd,asfalt
+316,przejazd,asfalt
+317,przejazd,asfalt
+318,droga rowerowa,asfalt
+319,przejazd,asfalt
+320,przejazd,asfalt
+323,przejazd,asfalt
+324,przejazd,asfalt
+325,ciąg pieszo-rowerowy,asfalt
+326,ciąg pieszo-rowerowy,asfalt
+327,ciąg pieszo-rowerowy,asfalt
+328,droga rowerowa,asfalt
+329,przejazd,asfalt
+330,przejazd,asfalt
+331,przejazd,asfalt
+332,droga rowerowa,asfalt
+333,droga rowerowa,asfalt
+334,przejazd,asfalt
+335,przejazd,asfalt
+336,przejazd,asfalt
+337,przejazd,asfalt
+338,ciąg pieszo-rowerowy,asfalt
+339,ciąg pieszo-rowerowy,asfalt
+340,przejazd,asfalt
+341,ciąg pieszo-rowerowy,asfalt
+342,przejazd,asfalt
+343,ciąg pieszo-rowerowy,asfalt
+344,droga rowerowa,asfalt
+345,przejazd,asfalt
+346,przejazd,asfalt
+347,przejazd,asfalt
+348,ciąg pieszo-rowerowy,asfalt
+349,ciąg pieszo-rowerowy,szuter
+350,ciąg pieszo-rowerowy,asfalt
+351,ciąg pieszo-rowerowy,asfalt
+352,ciąg pieszo-rowerowy,szuter
+353,droga rowerowa,asfalt
+354,przejazd,asfalt
+355,przejazd,asfalt
+356,droga rowerowa,asfalt
+357,droga rowerowa,asfalt
+360,przejazd,asfalt
+361,przejazd,asfalt
+362,przejazd,asfalt
+363,droga rowerowa,asfalt
+365,przejazd,asfalt
+366,przejazd,asfalt
+367,przejazd,asfalt
+373,droga rowerowa,asfalt
+374,droga rowerowa,asfalt
+375,droga rowerowa,asfalt
+376,przejazd,asfalt
+377,przejazd,asfalt
+378,ciąg pieszo-rowerowy,asfalt
+379,ciąg pieszo-rowerowy,asfalt
+380,przejazd,asfalt
+381,przejazd,asfalt
+382,przejazd,asfalt
+383,przejazd,asfalt
+384,przejazd,asfalt
+385,ciąg pieszo-rowerowy,asfalt
+386,droga rowerowa,asfalt
+387,inny,asfalt
+388,przejazd,asfalt
+389,ciąg pieszo-rowerowy,asfalt
+390,ciąg pieszo-rowerowy,asfalt
+391,droga rowerowa,asfalt
+392,przejazd,asfalt
+393,droga rowerowa,asfalt
+394,droga rowerowa,asfalt
+395,kontrapas,asfalt
+396,przejazd,asfalt
+397,ciąg pieszo-rowerowy,asfalt
+398,przejazd,asfalt
+399,przejazd,asfalt
+400,ciąg pieszo-rowerowy,asfalt
+401,droga rowerowa,asfalt
+402,przejazd,asfalt
+403,ciąg pieszo-rowerowy,asfalt
+404,droga rowerowa,asfalt
+405,przejazd,asfalt
+406,droga rowerowa,asfalt
+407,przejazd,asfalt
+408,ciąg pieszo-rowerowy,asfalt
+409,droga rowerowa,asfalt
+410,droga rowerowa,asfalt
+411,przejazd,asfalt
+412,droga rowerowa,asfalt
+413,przejazd,asfalt
+414,przejazd,asfalt
+415,droga rowerowa,asfalt
+416,droga rowerowa,asfalt
+417,przejazd,asfalt
+418,przejazd,asfalt
+420,droga rowerowa,asfalt
+421,droga rowerowa,asfalt
+422,droga rowerowa,asfalt
+423,przejazd,asfalt
+424,przejazd,asfalt
+425,przejazd,asfalt
+426,droga rowerowa,asfalt
+429,przejazd,asfalt
+430,przejazd,asfalt
+431,ciąg pieszo-rowerowy,asfalt
+432,ciąg pieszo-rowerowy,asfalt
+433,przejazd,asfalt
+434,przejazd,asfalt
+435,przejazd,asfalt
+436,przejazd,asfalt
+437,przejazd,asfalt
+438,przejazd,asfalt
+439,ciąg pieszo-rowerowy,asfalt
+440,przejazd,asfalt
+441,przejazd,asfalt
+442,przejazd,asfalt
+443,droga rowerowa,asfalt
+444,przejazd,asfalt
+445,przejazd,asfalt
+446,przejazd,asfalt
+447,przejazd,asfalt
+448,przejazd,asfalt
+449,przejazd,asfalt
+450,przejazd,asfalt
+451,droga rowerowa,asfalt
+452,przejazd,asfalt
+453,ciąg pieszo-rowerowy,asfalt
+454,droga rowerowa,asfalt
+455,przejazd,asfalt
+456,przejazd,asfalt
+457,droga rowerowa,asfalt
+458,droga rowerowa,asfalt
+459,przejazd,asfalt
+460,droga rowerowa,asfalt
+461,droga rowerowa,asfalt
+463,droga rowerowa,asfalt
+464,przejazd,asfalt
+465,przejazd,asfalt
+466,ciąg pieszo-rowerowy,asfalt
+467,przejazd,asfalt
+468,przejazd,asfalt
+469,przejazd,asfalt
+470,przejazd,asfalt
+471,ciąg pieszo-rowerowy,asfalt
+472,ciąg pieszo-rowerowy,asfalt
+473,przejazd,asfalt
+474,przejazd,asfalt
+475,przejazd,asfalt
+476,przejazd,asfalt
+477,przejazd,asfalt
+478,droga rowerowa,asfalt
+479,przejazd,asfalt
+480,kontrapas,asfalt
+481,przejazd,asfalt
+482,przejazd,asfalt
+483,przejazd,asfalt
+484,przejazd,asfalt
+485,droga rowerowa,asfalt
+486,przejazd,asfalt
+487,droga rowerowa,asfalt
+488,przejazd,asfalt
+489,droga rowerowa,asfalt
+490,przejazd,asfalt
+491,przejazd,asfalt
+492,ciąg pieszo-rowerowy,asfalt
+493,przejazd,asfalt
+494,droga rowerowa,asfalt
+495,droga rowerowa,asfalt
+496,przejazd,asfalt
+497,przejazd,asfalt
+498,ciąg pieszo-rowerowy,asfalt
+499,przejazd,asfalt
+500,przejazd,asfalt
+501,przejazd,asfalt
+502,przejazd,asfalt
+503,droga rowerowa,asfalt
+504,droga rowerowa,asfalt
+505,przejazd,asfalt
+506,droga rowerowa,asfalt
+507,przejazd,asfalt
+508,przejazd,asfalt
+509,przejazd,asfalt
+510,przejazd,asfalt
+511,przejazd,asfalt
+512,droga rowerowa,asfalt
+513,droga rowerowa,asfalt
+514,droga rowerowa,asfalt
+515,ciąg pieszo-rowerowy,asfalt
+516,przejazd,asfalt
+517,przejazd,asfalt
+518,droga rowerowa,asfalt
+519,ciąg pieszo-rowerowy,asfalt
+520,ciąg pieszo-rowerowy,asfalt
+521,droga rowerowa,asfalt
+522,ciąg pieszo-rowerowy,asfalt
+523,ciąg pieszo-rowerowy,asfalt
+524,ciąg pieszo-rowerowy,asfalt
+525,ciąg pieszo-rowerowy,asfalt
+526,droga rowerowa,asfalt
+527,ciąg pieszo-rowerowy,asfalt
+528,przejazd,asfalt
+529,droga rowerowa,asfalt
+530,droga rowerowa,asfalt
+531,droga rowerowa,asfalt
+532,droga rowerowa,asfalt
+533,przejazd,asfalt
+534,przejazd,asfalt
+535,przejazd,asfalt
+536,przejazd,asfalt
+537,przejazd,asfalt
+538,przejazd,asfalt
+539,droga rowerowa,asfalt
+540,ciąg pieszo-rowerowy,asfalt
+541,przejazd,asfalt
+542,przejazd,asfalt
+543,droga rowerowa,asfalt
+544,ciąg pieszo-rowerowy,asfalt
+545,przejazd,asfalt
+546,przejazd,asfalt
+547,droga rowerowa,asfalt
+548,przejazd,asfalt
+549,przejazd,asfalt
+550,ciąg pieszo-rowerowy,asfalt
+551,przejazd,asfalt
+552,ciąg pieszo-rowerowy,asfalt
+553,przejazd,asfalt
+554,przejazd,asfalt
+555,ciąg pieszo-rowerowy,asfalt
+556,przejazd,asfalt
+557,ciąg pieszo-rowerowy,asfalt
+558,ciąg pieszo-rowerowy,asfalt
+559,przejazd,asfalt
+560,przejazd,asfalt
+561,przejazd,asfalt
+562,przejazd,asfalt
+563,przejazd,asfalt
+564,przejazd,asfalt
+565,droga rowerowa,asfalt
+566,droga rowerowa,asfalt
+567,przejazd,asfalt
+568,przejazd,asfalt
+569,droga rowerowa,asfalt
+570,ciąg pieszo-rowerowy,asfalt
+571,przejazd,asfalt
+572,przejazd,asfalt
+573,przejazd,asfalt
+574,przejazd,asfalt
+575,przejazd,asfalt
+576,droga rowerowa,asfalt
+577,droga rowerowa,asfalt
+578,droga rowerowa,asfalt
+579,przejazd,asfalt
+580,droga rowerowa,asfalt
+581,przejazd,asfalt
+582,droga rowerowa,asfalt
+583,przejazd,asfalt
+584,przejazd,asfalt
+585,przejazd,asfalt
+586,przejazd,asfalt
+587,droga rowerowa,asfalt
+588,droga rowerowa,asfalt
+589,przejazd,asfalt
+590,ciąg pieszo-rowerowy,asfalt
+591,ciąg pieszo-rowerowy,asfalt
+592,droga rowerowa,asfalt
+593,przejazd,asfalt
+594,przejazd,asfalt
+595,przejazd,asfalt
+596,przejazd,asfalt
+597,przejazd,asfalt
+598,przejazd,asfalt
+599,przejazd,asfalt
+600,przejazd,asfalt
+601,przejazd,asfalt
+602,przejazd,asfalt
+603,droga rowerowa,asfalt
+604,przejazd,asfalt
+605,przejazd,asfalt
+606,przejazd,asfalt
+607,przejazd,asfalt
+608,przejazd,asfalt
+609,droga rowerowa,asfalt
+610,przejazd,asfalt
+611,przejazd,asfalt
+612,kontraruch,asfalt
+613,ciąg pieszo-rowerowy,asfalt
+614,droga rowerowa,asfalt
+615,droga rowerowa,asfalt
+616,przejazd,asfalt
+617,przejazd,asfalt
+618,przejazd,asfalt
+619,droga rowerowa,asfalt
+620,przejazd,asfalt
+621,przejazd,asfalt
+622,przejazd,asfalt
+623,przejazd,asfalt
+624,przejazd,asfalt
+625,przejazd,asfalt
+626,droga rowerowa,asfalt
+627,przejazd,asfalt
+629,przejazd,asfalt
+630,droga rowerowa,asfalt
+631,przejazd,asfalt
+632,przejazd,asfalt
+633,przejazd,asfalt
+634,przejazd,asfalt
+635,przejazd,asfalt
+636,droga rowerowa,asfalt
+637,przejazd,asfalt
+638,przejazd,asfalt
+639,droga rowerowa,asfalt
+640,przejazd,asfalt
+641,przejazd,asfalt
+642,przejazd,asfalt
+643,droga rowerowa,asfalt
+644,droga rowerowa,asfalt
+645,droga rowerowa,asfalt
+646,droga rowerowa,asfalt
+647,przejazd,asfalt
+648,droga rowerowa,asfalt
+649,przejazd,asfalt
+650,przejazd,asfalt
+651,przejazd,asfalt
+652,droga rowerowa,asfalt
+653,ciąg pieszo-rowerowy,asfalt
+654,przejazd,asfalt
+655,przejazd,asfalt
+656,przejazd,asfalt
+657,ciąg pieszo-rowerowy,asfalt
+658,ciąg pieszo-rowerowy,asfalt
+659,przejazd,asfalt
+660,droga rowerowa,asfalt
+661,droga rowerowa,asfalt
+662,przejazd,asfalt
+663,przejazd,asfalt
+664,ciąg pieszo-rowerowy,asfalt
+665,droga rowerowa,asfalt
+666,ciąg pieszo-rowerowy,asfalt
+667,droga rowerowa,asfalt
+668,droga rowerowa,asfalt
+669,ciąg pieszo-rowerowy,asfalt
+670,ciąg pieszo-rowerowy,asfalt
+671,ciąg pieszo-rowerowy,asfalt
+672,ciąg pieszo-rowerowy,asfalt
+673,przejazd,asfalt
+674,ciąg pieszo-rowerowy,asfalt
+675,droga rowerowa,asfalt
+676,przejazd,asfalt
+677,przejazd,asfalt
+678,ciąg pieszo-rowerowy,asfalt
+679,droga rowerowa,asfalt
+680,droga rowerowa,asfalt
+681,droga rowerowa,asfalt
+682,droga rowerowa,asfalt
+683,droga rowerowa,asfalt
+684,przejazd,asfalt
+685,ciąg pieszo-rowerowy,asfalt
+686,przejazd,asfalt
+687,przejazd,asfalt
+688,przejazd,asfalt
+689,droga rowerowa,asfalt
+690,droga rowerowa,asfalt
+691,przejazd,asfalt
+692,przejazd,asfalt
+693,ciąg pieszo-rowerowy,asfalt
+694,przejazd,asfalt
+695,droga rowerowa,asfalt
+696,droga rowerowa,asfalt
+697,ciąg pieszo-rowerowy,asfalt
+698,przejazd,asfalt
+699,droga rowerowa,asfalt
+700,droga rowerowa,asfalt
+701,droga rowerowa,asfalt
+702,ciąg pieszo-rowerowy,asfalt
+703,przejazd,asfalt
+704,przejazd,asfalt
+705,przejazd,asfalt
+706,przejazd,asfalt
+707,droga rowerowa,asfalt
+708,droga rowerowa,asfalt
+709,droga rowerowa,asfalt
+710,droga rowerowa,asfalt
+711,droga rowerowa,asfalt
+712,ciąg pieszo-rowerowy,asfalt
+713,przejazd,asfalt
+714,przejazd,asfalt
+715,droga rowerowa,asfalt
+716,przejazd,asfalt
+717,przejazd,asfalt
+718,droga rowerowa,asfalt
+719,przejazd,asfalt
+720,przejazd,asfalt
+721,kontraruch,asfalt
+722,chodnik dopuszczony do ruchu rowerowego,asfalt
+723,droga rowerowa,asfalt
+724,przejazd,asfalt
+725,droga rowerowa,asfalt
+726,ciąg pieszo-rowerowy,asfalt
+727,przejazd,asfalt
+728,droga rowerowa,asfalt
+729,przejazd,asfalt
+730,przejazd,asfalt
+731,przejazd,asfalt
+732,pas rowerowy,asfalt
+733,przejazd,asfalt
+734,droga rowerowa,asfalt
+735,kontrapas,asfalt
+736,przejazd,asfalt
+737,droga rowerowa,asfalt
+738,ciąg pieszo-rowerowy,asfalt
+739,droga rowerowa,asfalt
+740,droga rowerowa,asfalt
+741,droga rowerowa,asfalt
+742,przejazd,asfalt
+743,przejazd,asfalt
+744,droga rowerowa,asfalt
+745,droga rowerowa,asfalt
+746,przejazd,asfalt
+747,droga rowerowa,asfalt
+748,przejazd,asfalt
+749,przejazd,asfalt
+750,droga rowerowa,asfalt
+751,droga rowerowa,asfalt
+752,droga rowerowa,asfalt
+753,droga rowerowa,asfalt
+754,ciąg pieszo-rowerowy,asfalt
+755,inny,asfalt
+756,przejazd,asfalt
+757,droga rowerowa,asfalt
+758,droga rowerowa,asfalt
+759,droga rowerowa,asfalt
+760,droga rowerowa,asfalt
+761,przejazd,asfalt
+762,przejazd,asfalt
+763,droga rowerowa,asfalt
+764,droga rowerowa,asfalt
+765,droga rowerowa,asfalt
+766,przejazd,asfalt
+767,przejazd,asfalt
+768,przejazd,asfalt
+769,ciąg pieszo-rowerowy,asfalt
+770,droga rowerowa,asfalt
+771,przejazd,asfalt
+772,droga rowerowa,asfalt
+773,droga rowerowa,asfalt
+774,przejazd,asfalt
+775,ciąg pieszo-rowerowy,asfalt
+776,przejazd,asfalt
+777,przejazd,asfalt
+778,ciąg pieszo-rowerowy,asfalt
+779,droga rowerowa,asfalt
+780,przejazd,asfalt
+781,przejazd,asfalt
+782,droga rowerowa,asfalt
+783,ciąg pieszo-rowerowy,asfalt
+784,droga rowerowa,asfalt
+785,droga rowerowa,asfalt
+786,przejazd,asfalt
+787,ciąg pieszo-rowerowy,asfalt
+788,przejazd,asfalt
+789,przejazd,asfalt
+790,przejazd,asfalt
+791,droga rowerowa,asfalt
+792,kontrapas,asfalt
+793,przejazd,asfalt
+794,przejazd,asfalt
+795,przejazd,asfalt
+796,droga rowerowa,asfalt
+797,przejazd,asfalt
+798,przejazd,asfalt
+799,droga rowerowa,asfalt
+800,przejazd,asfalt
+801,droga rowerowa,asfalt
+802,droga rowerowa,asfalt
+803,ciąg pieszo-rowerowy,asfalt
+804,ciąg pieszo-rowerowy,asfalt
+805,przejazd,asfalt
+806,przejazd,asfalt
+807,droga rowerowa,asfalt
+808,przejazd,asfalt
+809,droga rowerowa,asfalt
+810,droga rowerowa,asfalt
+811,droga rowerowa,asfalt
+812,przejazd,asfalt
+813,przejazd,asfalt
+814,droga rowerowa,asfalt
+815,przejazd,asfalt
+816,przejazd,asfalt
+817,droga rowerowa,asfalt
+818,przejazd,asfalt
+819,droga rowerowa,asfalt
+820,droga rowerowa,asfalt
+821,przejazd,asfalt
+822,droga rowerowa,asfalt
+823,przejazd,asfalt
+824,przejazd,asfalt
+825,droga rowerowa,asfalt
+826,przejazd,asfalt
+827,droga rowerowa,asfalt
+828,droga rowerowa,asfalt
+829,przejazd,asfalt
+830,droga rowerowa,asfalt
+831,droga rowerowa,asfalt
+832,droga rowerowa,asfalt
+833,droga rowerowa,asfalt
+834,droga rowerowa,asfalt
+835,droga rowerowa,asfalt
+836,droga rowerowa,asfalt
+837,przejazd,asfalt
+838,droga rowerowa,asfalt
+839,przejazd,asfalt
+840,przejazd,asfalt
+841,droga rowerowa,asfalt
+842,przejazd,asfalt
+843,przejazd,asfalt
+844,przejazd,asfalt
+845,przejazd,asfalt
+846,ciąg pieszo-rowerowy,asfalt
+847,przejazd,asfalt
+848,kontrapas,asfalt
+849,kontraruch,asfalt
+850,kontraruch,asfalt
+851,kontraruch,asfalt
+852,przejazd,asfalt
+853,przejazd,asfalt
+854,przejazd,asfalt
+855,kontraruch,asfalt
+856,przejazd,asfalt
+857,chodnik dopuszczony do ruchu rowerowego,asfalt
+858,chodnik dopuszczony do ruchu rowerowego,asfalt
+859,kontraruch,asfalt
+860,kontraruch,asfalt
+861,kontraruch,asfalt
+862,kontraruch,asfalt
+863,inny,asfalt
+864,inny,asfalt
+865,inny,asfalt
+866,kontrapas,asfalt
+867,przejazd,asfalt
+868,kontraruch,asfalt
+869,kontraruch,asfalt
+870,inny,asfalt
+871,kontraruch,asfalt
+872,kontraruch,asfalt
+873,kontraruch,asfalt
+874,kontraruch,asfalt
+875,kontrapas,asfalt
+876,kontrapas,asfalt
+877,kontraruch,asfalt
+878,kontrapas,asfalt
+879,kontraruch,asfalt
+880,droga rowerowa,asfalt
+881,kontraruch,asfalt
+882,kontraruch,asfalt
+883,kontraruch,asfalt
+884,kontraruch,asfalt
+885,kontrapas,asfalt
+886,kontraruch,asfalt
+887,kontraruch,asfalt
+888,droga rowerowa,asfalt
+889,przejazd,asfalt
+890,droga rowerowa,asfalt
+891,przejazd,asfalt
+892,kontraruch,asfalt
+893,kontraruch,asfalt
+894,kontraruch,asfalt
+895,kontraruch,asfalt
+896,kontraruch,asfalt
+897,kontraruch,asfalt
+898,kontraruch,asfalt
+899,kontraruch,asfalt
+900,droga rowerowa,asfalt
+901,kontraruch,asfalt
+902,kontraruch,asfalt
+903,przejazd,asfalt
+904,przejazd,asfalt
+905,kontraruch,asfalt
+906,inny,asfalt
+907,przejazd,asfalt
+908,przejazd,asfalt
+909,kontraruch,asfalt
+910,kontraruch,asfalt
+911,kontraruch,asfalt
+912,kontraruch,asfalt
+913,kontraruch,asfalt
+914,kontraruch,asfalt
+915,kontraruch,asfalt
+916,kontraruch,asfalt
+917,kontraruch,asfalt
+918,kontraruch,asfalt
+919,kontraruch,asfalt
+920,kontrapas,asfalt
+921,kontraruch,asfalt
+922,kontraruch,asfalt
+923,kontraruch,asfalt
+924,kontraruch,asfalt
+925,kontraruch,asfalt
+926,kontraruch,asfalt
+927,kontraruch,asfalt
+928,kontraruch,asfalt
+929,kontraruch,asfalt
+930,kontraruch,asfalt
+931,kontrapas,asfalt
+932,kontraruch,asfalt
+933,kontraruch,asfalt
+934,kontraruch,asfalt
+935,kontraruch,asfalt
+936,kontraruch,asfalt
+937,kontraruch,asfalt
+938,kontraruch,asfalt
+939,kontraruch,asfalt
+940,kontrapas,asfalt
+941,inny,kostka
+942,inny,asfalt
+943,kontrapas,asfalt
+944,kontrapas,asfalt
+945,inny,asfalt
+946,kontrapas,asfalt
+947,kontraruch,asfalt
+948,kontrapas,asfalt
+949,kontraruch,asfalt
+950,kontraruch,kostka
+951,inny,asfalt
+952,inny,asfalt
+953,kontraruch,asfalt
+954,kontraruch,kostka
+955,kontraruch,asfalt
+956,kontrapas,asfalt
+957,kontrapas,asfalt
+958,kontraruch,asfalt
+959,kontrapas,asfalt
+960,kontrapas,asfalt
+961,kontraruch,asfalt
+962,kontraruch,asfalt
+963,kontraruch,asfalt
+964,inny,asfalt
+965,inny,kostka
+966,inny,kostka
+967,inny,kostka
+968,kontraruch,kostka
+969,kontraruch,asfalt
+970,kontraruch,asfalt
+971,inny,kostka
+972,kontraruch,asfalt
+973,inny,kostka
+974,inny,asfalt
+975,kontrapas,asfalt
+976,inny,asfalt
+977,kontrapas,asfalt
+978,kontraruch,kostka
+979,inny,kostka
+980,kontrapas,kostka
+981,kontraruch,asfalt
+982,inny,asfalt
+983,kontraruch,asfalt
+984,kontraruch,asfalt
+985,kontrapas,asfalt
+986,kontraruch,kostka
+987,kontraruch,asfalt
+988,droga rowerowa,asfalt
+989,kontraruch,asfalt
+990,inny,kostka
+991,droga rowerowa,asfalt
+992,kontraruch,asfalt
+993,kontraruch,asfalt
+994,kontraruch,asfalt
+995,kontrapas,asfalt
+996,kontraruch,asfalt
+997,kontraruch,asfalt
+998,pas rowerowy,asfalt
+999,kontraruch,asfalt
+1000,kontraruch,asfalt
+1001,kontraruch,asfalt
+1002,kontraruch,asfalt
+1003,kontraruch,asfalt
+1004,kontraruch,asfalt
+1005,kontraruch,asfalt
+1006,kontraruch,asfalt
+1007,kontrapas,asfalt
+1008,kontraruch,asfalt
+1009,kontraruch,asfalt
+1010,kontraruch,asfalt
+1011,kontrapas,asfalt
+1012,kontrapas,asfalt
+1013,kontraruch,asfalt
+1014,kontraruch,asfalt
+1015,kontraruch,asfalt
+1016,kontraruch,asfalt
+1017,kontrapas,asfalt
+1018,kontraruch,asfalt
+1019,kontraruch,asfalt
+1020,kontraruch,asfalt
+1021,inny,asfalt
+1022,kontrapas,asfalt
+1023,kontraruch,asfalt
+1024,kontraruch,asfalt
+1025,kontraruch,asfalt
+1026,kontraruch,asfalt
+1027,kontraruch,asfalt
+1028,inny,asfalt
+1029,kontraruch,asfalt
+1030,kontraruch,asfalt
+1031,przejazd,asfalt
+1032,droga rowerowa,asfalt
+1033,kontrapas,asfalt
+1034,przejazd,asfalt
+1035,przejazd,asfalt
+1036,kontraruch,asfalt
+1037,kontraruch,asfalt
+1038,kontraruch,asfalt
+1039,pas rowerowy,asfalt
+1040,inny,asfalt
+1041,pas rowerowy,asfalt
+1042,pas rowerowy,asfalt
+1043,pas rowerowy,asfalt
+1044,pas rowerowy,asfalt
+1045,pas rowerowy,asfalt
+1046,pas rowerowy,asfalt
+1047,pas rowerowy,asfalt
+1048,pas rowerowy,asfalt
+1049,pas rowerowy,asfalt
+1050,przejazd,asfalt
+1051,kontraruch,asfalt
+1052,kontraruch,asfalt
+1053,kontraruch,asfalt
+1054,kontrapas,asfalt
+1055,kontraruch,asfalt
+1056,kontrapas,asfalt
+1057,kontraruch,asfalt
+1058,inny,asfalt
+1059,kontraruch,asfalt
+1060,kontraruch,asfalt
+1061,kontraruch,asfalt
+1062,kontraruch,asfalt
+1063,kontraruch,asfalt
+1064,kontraruch,asfalt
+1065,kontraruch,asfalt
+1066,kontraruch,asfalt
+1067,inny,asfalt
+1068,kontraruch,asfalt
+1069,inny,asfalt
+1070,inny,asfalt
+1071,kontraruch,asfalt
+1072,kontraruch,asfalt
+1073,kontrapas,asfalt
+1074,kontraruch,asfalt
+1075,droga rowerowa,asfalt
+1076,przejazd,asfalt
+1077,przejazd,asfalt
+1082,droga rowerowa,asfalt
+1083,przejazd,asfalt
+1084,inny,asfalt
+1085,przejazd,asfalt
+1088,ciąg pieszo-rowerowy,asfalt
+1092,ciąg pieszo-rowerowy,asfalt
+1093,ciąg pieszo-rowerowy,asfalt
+1094,kontraruch,asfalt
+1095,inny,asfalt
+1096,inny,asfalt
+1097,kontraruch,asfalt
+1098,inny,asfalt
+1099,inny,asfalt
+1100,inny,asfalt
+1101,ciąg pieszo-rowerowy,asfalt
+1102,droga rowerowa,asfalt
+1103,przejazd,asfalt
+1104,przejazd,asfalt
+1105,inny,asfalt
+1106,inny,asfalt
+1107,przejazd,asfalt
+1108,przejazd,asfalt
+1109,przejazd,asfalt
+1110,droga rowerowa,asfalt
+1111,przejazd,asfalt
+1112,przejazd,asfalt
+1113,kontrapas,asfalt
+1114,przejazd,asfalt
+1115,kontrapas,asfalt
+1116,kontrapas,asfalt
+1118,droga rowerowa,asfalt
+1121,kontrapas,asfalt
+1122,ciąg pieszo-rowerowy,asfalt
+1127,pas rowerowy,asfalt
+1128,kontraruch,asfalt
+1129,inny,asfalt
+1130,kontraruch,asfalt
+1131,pas rowerowy,asfalt
+1132,kontraruch,asfalt
+1133,kontraruch,asfalt
+1134,kontraruch,asfalt
+1135,kontraruch,asfalt
+1136,kontraruch,asfalt
+1137,kontraruch,asfalt
+1138,kontraruch,asfalt
+1139,kontraruch,asfalt
+1140,kontrapas,asfalt
+1141,kontrapas,asfalt
+1142,kontrapas,asfalt
+1143,kontraruch,asfalt
+1144,kontraruch,asfalt
+1145,kontraruch,asfalt
+1146,kontraruch,asfalt
+1147,kontraruch,asfalt
+1148,inny,asfalt
+1149,kontraruch,asfalt
+1150,pas rowerowy,asfalt
+1151,kontrapas,asfalt
+1152,kontraruch,asfalt
+1153,kontraruch,asfalt
+1154,kontraruch,asfalt
+1155,kontraruch,asfalt
+1156,kontrapas,asfalt
+1157,kontraruch,asfalt
+1158,kontraruch,asfalt
+1159,kontraruch,asfalt
+1160,kontraruch,asfalt
+1161,kontraruch,asfalt
+1162,kontrapas,asfalt
+1163,kontraruch,asfalt
+1164,kontraruch,asfalt
+1165,kontraruch,asfalt
+1166,kontraruch,asfalt
+1167,kontraruch,asfalt
+1168,kontraruch,asfalt
+1169,kontrapas,asfalt
+1170,kontraruch,asfalt
+1171,kontraruch,asfalt
+1172,kontraruch,asfalt
+1173,kontraruch,asfalt
+1174,kontraruch,asfalt
+1175,kontraruch,asfalt
+1176,kontraruch,asfalt
+1177,kontraruch,asfalt
+1178,kontraruch,asfalt
+1179,kontraruch,asfalt
+1180,kontraruch,asfalt
+1181,kontraruch,asfalt
+1182,kontraruch,asfalt
+1183,kontrapas,asfalt
+1184,kontraruch,asfalt
+1185,kontraruch,asfalt
+1186,kontraruch,asfalt
+1187,kontraruch,asfalt
+1188,kontrapas,asfalt
+1189,kontraruch,asfalt
+1190,kontraruch,asfalt
+1191,kontraruch,asfalt
+1192,kontraruch,asfalt
+1193,kontraruch,asfalt
+1194,kontraruch,asfalt
+1195,kontraruch,asfalt
+1196,kontraruch,asfalt
+1197,kontraruch,asfalt
+1198,kontraruch,asfalt
+1199,kontrapas,asfalt
+1200,droga rowerowa,asfalt
+1201,przejazd,asfalt
+1202,kontrapas,asfalt
+1203,droga rowerowa,asfalt
+1204,przejazd,asfalt
+1205,kontraruch,asfalt
+1206,ciąg pieszo-rowerowy,asfalt
+1207,kontraruch,asfalt
+1208,pas rowerowy,asfalt
+1209,pas rowerowy,asfalt
+1210,inny,asfalt
+1211,kontrapas,asfalt
+1212,inny,asfalt
+1213,kontraruch,asfalt
+1214,kontrapas,asfalt
+1215,inny,asfalt
+1216,inny,asfalt
+1217,kontraruch,asfalt
+1218,kontraruch,asfalt
+1219,kontraruch,asfalt
+1220,inny,asfalt
+1221,kontraruch,asfalt
+1222,kontraruch,asfalt
+1223,kontraruch,asfalt
+1224,inny,asfalt
+1225,inny,asfalt
+1226,kontrapas,asfalt
+1227,kontraruch,asfalt
+1228,przejazd,asfalt
+1229,przejazd,asfalt
+1230,przejazd,asfalt
+1231,przejazd,asfalt
+1232,przejazd,asfalt
+1233,ciąg pieszo-rowerowy,asfalt
+1234,przejazd,asfalt
+1235,przejazd,asfalt
+1236,droga rowerowa,asfalt
+1237,ciąg pieszo-rowerowy,asfalt
+1238,ciąg pieszo-rowerowy,asfalt
+1239,ciąg pieszo-rowerowy,asfalt
+1240,droga rowerowa,asfalt
+1241,droga rowerowa,asfalt
+1242,przejazd,asfalt
+1243,przejazd,asfalt
+1244,droga rowerowa,asfalt
+1245,przejazd,asfalt
+1246,przejazd,asfalt
+1247,ciąg pieszo-rowerowy,asfalt
+1248,droga rowerowa,asfalt
+1249,droga rowerowa,asfalt
+1250,droga rowerowa,asfalt
+1251,przejazd,asfalt
+1252,droga rowerowa,asfalt
+1253,przejazd,asfalt
+1254,przejazd,asfalt
+1255,droga rowerowa,asfalt
+1256,przejazd,asfalt
+1257,droga rowerowa,asfalt
+1258,przejazd,asfalt
+1259,przejazd,asfalt
+1260,droga rowerowa,asfalt
+1261,przejazd,asfalt
+1262,droga rowerowa,asfalt
+1263,przejazd,asfalt
+1264,droga rowerowa,asfalt
+1265,przejazd,asfalt
+1266,droga rowerowa,asfalt
+1267,przejazd,asfalt
+1268,droga rowerowa,asfalt
+1269,droga rowerowa,asfalt
+1270,przejazd,asfalt
+1271,przejazd,asfalt
+1272,ciąg pieszo-rowerowy,asfalt
+1273,przejazd,asfalt
+1274,ciąg pieszo-rowerowy,asfalt
+1275,przejazd,asfalt
+1276,droga rowerowa,asfalt
+1277,przejazd,asfalt
+1278,inny,asfalt
+1279,przejazd,asfalt
+1280,inny,asfalt
+1281,inny,asfalt
+1282,inny,asfalt
+1283,przejazd,asfalt
+1284,przejazd,asfalt
+1285,przejazd,asfalt
+1286,inny,asfalt
+1287,droga rowerowa,asfalt
+1288,przejazd,asfalt
+1289,droga rowerowa,asfalt
+1290,ciąg pieszo-rowerowy,asfalt
+1291,droga rowerowa,asfalt
+1292,przejazd,asfalt
+1293,droga rowerowa,asfalt
+1294,przejazd,asfalt
+1295,droga rowerowa,asfalt
+1296,przejazd,asfalt
+1297,droga rowerowa,asfalt
+1298,przejazd,asfalt
+1299,przejazd,asfalt
+1300,droga rowerowa,asfalt
+1301,kontraruch,asfalt
+1302,droga rowerowa,asfalt
+1303,przejazd,asfalt
+1304,droga rowerowa,asfalt
+1305,kontraruch,asfalt
+1306,przejazd,asfalt
+1307,przejazd,asfalt
+1308,przejazd,asfalt
+1309,droga rowerowa,asfalt
+1310,przejazd,asfalt
+1311,droga rowerowa,asfalt
+1312,inny,asfalt
+1313,ciąg pieszo-rowerowy,asfalt
+1314,ciąg pieszo-rowerowy,asfalt
+1315,droga rowerowa,asfalt
+1316,przejazd,asfalt
+1317,droga rowerowa,asfalt
+1318,przejazd,asfalt
+1319,droga rowerowa,asfalt
+1320,przejazd,asfalt
+1321,droga rowerowa,asfalt
+1322,przejazd,asfalt
+1323,droga rowerowa,asfalt
+1324,droga rowerowa,asfalt
+1325,przejazd,asfalt
+1326,droga rowerowa,asfalt
+1327,droga rowerowa,asfalt
+1328,droga rowerowa,asfalt
+1329,droga rowerowa,asfalt
+1330,droga rowerowa,asfalt
+1331,droga rowerowa,asfalt
+1332,przejazd,asfalt
+1333,przejazd,asfalt
+1334,kontraruch,asfalt
+1335,kontraruch,asfalt
+1336,kontraruch,asfalt
+1337,droga rowerowa,asfalt
+1338,przejazd,asfalt
+1339,przejazd,asfalt
+1340,inny,asfalt
+1341,ciąg pieszo-rowerowy,asfalt
+1342,ciąg pieszo-rowerowy,asfalt
+1343,ciąg pieszo-rowerowy,asfalt
+1344,ciąg pieszo-rowerowy,asfalt
+1345,ciąg pieszo-rowerowy,asfalt
+1346,przejazd,asfalt
+1347,droga rowerowa,asfalt
+1348,przejazd,asfalt
+1349,droga rowerowa,asfalt
+1350,przejazd,asfalt
+1351,droga rowerowa,asfalt
+1352,przejazd,asfalt
+1353,przejazd,asfalt
+1354,przejazd,asfalt
+1355,przejazd,asfalt
+1356,droga rowerowa,asfalt
+1357,przejazd,asfalt
+1358,przejazd,asfalt
+1359,przejazd,asfalt
+1360,przejazd,asfalt
+1361,przejazd,asfalt
+1362,przejazd,asfalt
+1363,przejazd,asfalt
+1364,droga rowerowa,asfalt
+1365,droga rowerowa,asfalt
+1366,przejazd,asfalt
+1367,droga rowerowa,asfalt
+1368,przejazd,asfalt
+1369,droga rowerowa,asfalt
+1370,przejazd,asfalt
+1371,przejazd,asfalt
+1372,droga rowerowa,asfalt
+1373,droga rowerowa,asfalt
+1374,droga rowerowa,asfalt
+1375,droga rowerowa,asfalt
+1376,przejazd,asfalt
+1377,ciąg pieszo-rowerowy,asfalt
+1378,przejazd,asfalt
+1379,ciąg pieszo-rowerowy,asfalt
+1380,przejazd,asfalt
+1381,droga rowerowa,asfalt
+1382,przejazd,asfalt
+1383,przejazd,asfalt
+1384,przejazd,asfalt
+1385,przejazd,asfalt
+1386,droga rowerowa,asfalt
+1387,droga rowerowa,asfalt
+1388,przejazd,asfalt
+1389,przejazd,asfalt
+1390,inny,asfalt
+1391,przejazd,asfalt
+1392,inny,asfalt
+1393,przejazd,asfalt
+1394,przejazd,asfalt
+1395,ciąg pieszo-rowerowy,asfalt
+1396,przejazd,asfalt
+1397,droga rowerowa,asfalt
+1398,droga rowerowa,asfalt
+1399,przejazd,asfalt
+1400,droga rowerowa,asfalt
+1401,przejazd,asfalt
+1402,przejazd,asfalt
+1403,droga rowerowa,asfalt
+1404,droga rowerowa,asfalt
+1405,ciąg pieszo-rowerowy,asfalt
+1406,przejazd,asfalt
+1407,droga rowerowa,asfalt
+1408,droga rowerowa,asfalt
+1409,droga rowerowa,asfalt
+1410,droga rowerowa,asfalt
+1411,droga rowerowa,asfalt
+1412,przejazd,asfalt
+1413,przejazd,asfalt
+1414,przejazd,asfalt
+1415,droga rowerowa,asfalt
+1416,przejazd,asfalt
+1417,ciąg pieszo-rowerowy,asfalt
+1418,kontraruch,asfalt
+1419,kontraruch,asfalt
+1420,przejazd,asfalt
+1421,przejazd,asfalt
+1422,ciąg pieszo-rowerowy,asfalt
+1423,ciąg pieszo-rowerowy,asfalt
+1424,ciąg pieszo-rowerowy,asfalt
+1425,przejazd,asfalt
+1426,droga rowerowa,asfalt
+1427,droga rowerowa,asfalt
+1428,przejazd,asfalt
+1429,droga rowerowa,asfalt
+1430,przejazd,asfalt
+1431,droga rowerowa,asfalt
+1432,przejazd,asfalt
+1433,droga rowerowa,asfalt
+1434,przejazd,asfalt
+1435,droga rowerowa,asfalt
+1436,przejazd,asfalt
+1437,droga rowerowa,asfalt
+1438,przejazd,asfalt
+1439,przejazd,asfalt
+1440,przejazd,asfalt
+1441,droga rowerowa,asfalt
+1442,droga rowerowa,asfalt
+1443,droga rowerowa,asfalt
+1444,droga rowerowa,asfalt
+1445,droga rowerowa,asfalt
+1446,przejazd,asfalt
+1447,kontraruch,asfalt
+1448,droga rowerowa,asfalt
+1449,droga rowerowa,asfalt
+1450,droga rowerowa,asfalt
+1451,droga rowerowa,asfalt
+1452,droga rowerowa,asfalt
+1453,przejazd,asfalt
+1454,przejazd,asfalt
+1455,droga rowerowa,asfalt
+1456,droga rowerowa,asfalt
+1457,droga rowerowa,asfalt
+1458,droga rowerowa,asfalt
+1459,droga rowerowa,asfalt
+1460,droga rowerowa,asfalt
+1461,przejazd,asfalt
+1462,ciąg pieszo-rowerowy,asfalt
+1463,przejazd,asfalt
+1464,przejazd,asfalt
+1465,przejazd,asfalt
+1466,droga rowerowa,asfalt
+1467,przejazd,inna
+1468,droga rowerowa,asfalt
+1469,droga rowerowa,asfalt
+1470,droga rowerowa,asfalt
+1471,przejazd,asfalt
+1472,przejazd,asfalt
+1473,przejazd,asfalt
+1474,droga rowerowa,asfalt
+1475,droga rowerowa,asfalt
+1476,droga rowerowa,asfalt
+1477,droga rowerowa,asfalt
+1478,przejazd,asfalt
+1479,droga rowerowa,asfalt
+1480,droga rowerowa,asfalt
+1481,droga rowerowa,asfalt
+1482,droga rowerowa,asfalt
+1483,przejazd,asfalt
+1484,przejazd,asfalt
+1485,przejazd,asfalt
+1486,droga rowerowa,asfalt
+1487,przejazd,asfalt
+1488,droga rowerowa,asfalt
+1489,przejazd,asfalt
+1490,kontraruch,asfalt
+1491,kontrapas,asfalt
+1492,droga rowerowa,asfalt
+1493,inny,asfalt
+1494,inny,asfalt
+1495,inny,asfalt
+1496,przejazd,asfalt
+1497,inny,asfalt
+1498,przejazd,asfalt
+1499,kontrapas,asfalt
+1500,kontraruch,asfalt
+1501,kontraruch,asfalt
+1502,przejazd,asfalt
+1503,droga rowerowa,asfalt
+1504,kontraruch,asfalt
+1505,kontraruch,asfalt
+1506,przejazd,asfalt
+1507,kontraruch,asfalt
+1508,kontrapas,asfalt
+1509,kontraruch,asfalt
+1510,kontraruch,asfalt
+1511,przejazd,asfalt
+1512,ciąg pieszo-rowerowy,asfalt
+1513,inny,asfalt
+1514,droga rowerowa,asfalt
+1515,przejazd,asfalt
+1516,droga rowerowa,asfalt
+1517,przejazd,asfalt
+1518,droga rowerowa,asfalt
+1519,przejazd,asfalt
+1520,pas rowerowy,asfalt
+1521,pas rowerowy,asfalt
+1522,inny,asfalt
+1523,droga rowerowa,asfalt
+1524,kontraruch,asfalt
+1532,przejazd,asfalt
+1533,droga rowerowa,asfalt
+1534,droga rowerowa,asfalt
+1535,droga rowerowa,asfalt
+1536,przejazd,asfalt
+1537,droga rowerowa,asfalt
+1538,droga rowerowa,asfalt
+1539,droga rowerowa,asfalt
+1540,ciąg pieszo-rowerowy,asfalt
+1541,ciąg pieszo-rowerowy,asfalt
+1542,droga rowerowa,asfalt
+1543,przejazd,asfalt
+1544,przejazd,asfalt
+1545,droga rowerowa,asfalt
+1546,droga rowerowa,asfalt
+1547,droga rowerowa,asfalt
+1548,droga rowerowa,asfalt
+1549,droga rowerowa,asfalt
+1550,droga rowerowa,asfalt
+1551,przejazd,asfalt
+1552,droga rowerowa,asfalt
+1553,droga rowerowa,asfalt
+1554,droga rowerowa,asfalt
+1555,droga rowerowa,asfalt
+1556,przejazd,asfalt
+1557,droga rowerowa,asfalt
+1558,ciąg pieszo-rowerowy,asfalt
+1559,przejazd,asfalt
+1560,ciąg pieszo-rowerowy,asfalt
+1561,droga rowerowa,asfalt
+1562,droga rowerowa,asfalt
+1563,droga rowerowa,asfalt
+1564,droga rowerowa,asfalt
+1565,droga rowerowa,asfalt
+1566,droga rowerowa,asfalt
+1567,droga rowerowa,asfalt
+1568,przejazd,asfalt
+1569,droga rowerowa,asfalt
+1570,przejazd,asfalt
+1571,droga rowerowa,asfalt
+1572,droga rowerowa,asfalt
+1573,inny,asfalt
+1574,ciąg pieszo-rowerowy,asfalt
+1575,przejazd,asfalt
+1576,droga rowerowa,asfalt
+1577,przejazd,asfalt
+1578,droga rowerowa,asfalt
+1579,droga rowerowa,asfalt
+1580,droga rowerowa,asfalt
+1581,przejazd,asfalt
+1582,droga rowerowa,asfalt
+1583,droga rowerowa,asfalt
+1584,droga rowerowa,asfalt
+1585,ciąg pieszo-rowerowy,asfalt
+1586,inny,asfalt
+1587,droga rowerowa,asfalt
+1588,droga rowerowa,asfalt
+1589,droga rowerowa,asfalt
+1590,droga rowerowa,asfalt
+1591,przejazd,asfalt
+1592,droga rowerowa,asfalt
+1593,przejazd,asfalt
+1594,droga rowerowa,asfalt
+1595,droga rowerowa,asfalt
+1596,droga rowerowa,asfalt
+1597,droga rowerowa,asfalt
+1598,droga rowerowa,asfalt
+1599,droga rowerowa,asfalt
+1600,droga rowerowa,asfalt
+1601,droga rowerowa,asfalt
+1602,przejazd,asfalt
+1603,droga rowerowa,asfalt
+1604,droga rowerowa,asfalt
+1605,ciąg pieszo-rowerowy,asfalt
+1606,ciąg pieszo-rowerowy,asfalt
+1607,droga rowerowa,asfalt
+1608,droga rowerowa,asfalt
+1609,kontraruch,asfalt
+1610,droga rowerowa,asfalt
+1611,przejazd,asfalt
+1612,droga rowerowa,asfalt
+1613,przejazd,asfalt
+1614,ciąg pieszo-rowerowy,asfalt
+1615,ciąg pieszo-rowerowy,asfalt
+1616,inny,asfalt
+1617,inny,asfalt
+1618,ciąg pieszo-rowerowy,asfalt
+1619,przejazd,asfalt
+1620,kontraruch,asfalt
+1621,kontraruch,asfalt
+1622,droga rowerowa,asfalt
+1623,kontraruch,asfalt
+1624,przejazd,asfalt
+1625,droga rowerowa,asfalt
+1626,ciąg pieszo-rowerowy,asfalt
+1627,ciąg pieszo-rowerowy,asfalt
+1628,droga rowerowa,asfalt
+1629,droga rowerowa,asfalt
+1630,droga rowerowa,asfalt
+1631,ciąg pieszo-rowerowy,asfalt
+1632,droga rowerowa,asfalt
+1633,przejazd,asfalt
+1634,droga rowerowa,asfalt
+1635,droga rowerowa,asfalt
+1636,droga rowerowa,asfalt
+1637,droga rowerowa,asfalt
+1638,przejazd,asfalt
+1639,inny,asfalt
+1640,przejazd,asfalt
+1641,droga rowerowa,asfalt
+1642,droga rowerowa,asfalt
+1643,przejazd,asfalt
+1644,droga rowerowa,asfalt
+1645,przejazd,asfalt
+1646,przejazd,asfalt
+1647,droga rowerowa,asfalt
+1648,droga rowerowa,asfalt
+1649,droga rowerowa,asfalt
+1650,droga rowerowa,asfalt
+1651,przejazd,asfalt
+1652,droga rowerowa,asfalt
+1653,przejazd,asfalt
+1654,droga rowerowa,asfalt
+1655,droga rowerowa,asfalt
+1656,przejazd,asfalt
+1657,droga rowerowa,asfalt
+1658,droga rowerowa,asfalt
+1659,droga rowerowa,asfalt
+1660,inny,asfalt
+1661,przejazd,asfalt
+1662,droga rowerowa,asfalt
+1663,przejazd,asfalt
+1664,inny,asfalt
+1665,przejazd,asfalt
+1666,przejazd,asfalt
+1667,inny,asfalt
+1668,kontraruch,asfalt
+1669,ciąg pieszo-rowerowy,asfalt
+1670,droga rowerowa,asfalt
+1671,inny,asfalt
+1672,inny,asfalt
+1673,inny,asfalt
+1674,inny,asfalt
+1675,inny,asfalt
+1676,inny,asfalt
+1677,przejazd,asfalt
+1678,ciąg pieszo-rowerowy,asfalt
+1679,droga rowerowa,asfalt
+1680,droga rowerowa,asfalt
+1681,droga rowerowa,asfalt
+1682,przejazd,asfalt
+1683,droga rowerowa,asfalt
+1684,przejazd,asfalt
+1685,droga rowerowa,asfalt
+1686,droga rowerowa,asfalt
+1687,przejazd,asfalt
+1688,droga rowerowa,asfalt
+1689,przejazd,asfalt
+1690,przejazd,asfalt
+1691,droga rowerowa,asfalt
+1692,przejazd,asfalt
+1693,droga rowerowa,asfalt
+1694,przejazd,asfalt
+1695,inny,asfalt
+1696,kontraruch,asfalt
+1697,droga rowerowa,asfalt
+1698,przejazd,asfalt
+1699,droga rowerowa,asfalt
+1700,przejazd,asfalt
+1701,droga rowerowa,asfalt
+1702,droga rowerowa,asfalt
+1703,droga rowerowa,asfalt
+1704,przejazd,asfalt
+1705,przejazd,asfalt
+1706,przejazd,asfalt
+1707,droga rowerowa,asfalt
+1708,droga rowerowa,asfalt
+1709,droga rowerowa,asfalt
+1710,droga rowerowa,asfalt
+1711,droga rowerowa,asfalt
+1712,droga rowerowa,asfalt
+1713,droga rowerowa,asfalt
+1714,przejazd,asfalt
+1715,przejazd,asfalt
+1716,ciąg pieszo-rowerowy,asfalt
+1717,droga rowerowa,asfalt
+1718,przejazd,asfalt
+1719,droga rowerowa,asfalt
+1720,droga rowerowa,asfalt
+1721,przejazd,asfalt
+1722,przejazd,asfalt
+1723,droga rowerowa,asfalt
+1724,przejazd,asfalt
+1725,przejazd,asfalt
+1726,ciąg pieszo-rowerowy,asfalt
+1727,ciąg pieszo-rowerowy,asfalt
+1728,przejazd,asfalt
+1729,droga rowerowa,asfalt
+1730,pas rowerowy,asfalt
+1731,przejazd,asfalt
+1732,przejazd,asfalt
+1733,ciąg pieszo-rowerowy,asfalt
+1734,przejazd,asfalt
+1735,ciąg pieszo-rowerowy,asfalt
+1736,kontraruch,asfalt
+1737,ciąg pieszo-rowerowy,asfalt
+1738,przejazd,asfalt
+1739,droga rowerowa,asfalt
+1740,przejazd,asfalt
+1741,droga rowerowa,asfalt
+1742,droga rowerowa,asfalt
+1743,przejazd,asfalt
+1745,droga rowerowa,asfalt
+1747,B-1 T22,asfalt
+1748,kontraruch,asfalt
+1749,kontraruch,asfalt
+1750,kontraruch,asfalt
+1751,kontraruch,asfalt
+1752,kontraruch,asfalt
+1753,kontraruch,asfalt
+1754,kontraruch,asfalt
+1755,kontraruch,asfalt
+1756,kontraruch,asfalt
+1757,kontraruch,asfalt
+1758,przejazd,asfalt
+1759,ciąg pieszo-rowerowy,asfalt
+1760,przejazd,asfalt
+1761,przejazd,asfalt
+1762,droga rowerowa,asfalt
+1763,kontraruch,asfalt
+1764,kontraruch,asfalt
+1765,,alfalt
+1766,przejazd,asfalt
+1767,droga rowerowa,asfalt
+1768,inny,asfalt
+1769,przejazd,asfalt
+1770,przejazd,asfalt
+1771,przejazd,asfalt
+1772,przejazd,asfalt
+1773,inny,asfalt
+1774,przejazd,asfalt
+1775,droga rowerowa,asfalt
+1776,przejazd,asfalt
+1777,droga rowerowa,asfalt
+1778,przejazd,asfalt
+1779,droga rowerowa,asfalt
+1780,przejazd,asfalt
+1781,przejazd,asfalt
+1782,droga rowerowa,asfalt
+1783,droga rowerowa,asfalt
+1784,inny,asfalt
+1785,pas rowerowy,asfalt
+1786,pas rowerowy,asfalt
+1787,pas rowerowy,asfalt
+1788,pas rowerowy,asfalt
+1789,droga rowerowa,asfalt
+1790,ciąg pieszo-rowerowy,asfalt
+1791,przejazd,asfalt
+1792,ciąg pieszo-rowerowy,asfalt
+1793,przejazd,asfalt
+1794,ciąg pieszo-rowerowy,asfalt
+1795,przejazd,asfalt
+1796,ciąg pieszo-rowerowy,asfalt
+1797,przejazd,asfalt
+1798,kontraruch,asfalt
+1799,przejazd,asfalt
+1800,droga rowerowa,asfalt
+1801,kontraruch,asfalt
+1802,kontrapas,asfalt
+1803,przejazd,asfalt
+1804,przejazd,asfalt
+1805,przejazd,asfalt
+1806,przejazd,asfalt
+1807,droga rowerowa,asfalt
+1808,droga rowerowa,asfalt
+1809,droga rowerowa,asfalt
+1810,droga rowerowa,asfalt
+1811,przejazd,asfalt
+1812,przejazd,asfalt
+1813,droga rowerowa,asfalt
+1814,przejazd,asfalt
+1815,droga rowerowa,asfalt
+1816,przejazd,asfalt
+1817,przejazd,asfalt
+1818,przejazd,asfalt
+1819,przejazd,asfalt
+1820,droga rowerowa,asfalt
+1821,przejazd,asfalt
+1822,droga rowerowa,asfalt
+1823,przejazd,asfalt
+1824,droga rowerowa,asfalt
+1825,droga rowerowa,asfalt
+1826,przejazd,asfalt
+1827,przejazd,asfalt
+1828,kontrapas,asfalt
+1829,kontrapas,asfalt
+1830,kontraruch,asfalt
+1831,inny,asfalt
+1832,przejazd,asfalt
+1833,inny,asfalt
+1834,kontraruch,asfalt
+1835,kontraruch,asfalt
+1836,kontraruch,asfalt
+1837,kontraruch,asfalt
+1838,kontraruch,asfalt
+1839,kontraruch,asfalt
+1840,kontraruch,asfalt
+1841,kontrapas,asfalt
+1842,kontraruch,asfalt
+1843,kontraruch,asfalt
+1844,kontraruch,asfalt
+1845,inny,asfalt
+1846,kontraruch,asfalt
+1847,kontraruch,asfalt
+1848,kontraruch,asfalt
+1849,inny,asfalt
+1850,przejazd,asfalt
+1851,ciąg pieszo-rowerowy,asfalt
+1852,ciąg pieszo-rowerowy,asfalt
+1853,kontraruch,asfalt
+1854,przejazd,asfalt
+1855,chodnik dopuszczony do ruchu rowerowego,asfalt
+1856,przejazd,asfalt
+1857,droga rowerowa,asfalt
+1858,przejazd,asfalt
+1859,droga rowerowa,asfalt
+1860,chodnik dopuszczony do ruchu rowerowego,asfalt
+1861,przejazd,asfalt
+1862,chodnik dopuszczony do ruchu rowerowego,asfalt
+1863,przejazd,asfalt
+1864,chodnik dopuszczony do ruchu rowerowego,asfalt
+1865,przejazd,asfalt
+1866,chodnik dopuszczony do ruchu rowerowego,asfalt
+1867,przejazd,asfalt
+1868,chodnik dopuszczony do ruchu rowerowego,asfalt
+1869,przejazd,asfalt
+1870,kontraruch,asfalt
+1871,kontraruch,asfalt
+1872,kontraruch,asfalt
+1873,pas rowerowy,asfalt
+1874,kontrapas,asfalt
+1875,przejazd,asfalt
+1876,droga rowerowa,asfalt
+1877,przejazd,asfalt
+1878,droga rowerowa,asfalt
+1879,przejazd,asfalt
+1880,przejazd,asfalt
+1881,droga rowerowa,asfalt
+1882,przejazd,asfalt
+1883,ciąg pieszo-rowerowy,asfalt
+1884,przejazd,asfalt
+1885,ciąg pieszo-rowerowy,asfalt
+1886,przejazd,asfalt
+1887,kontrapas,asfalt
+1888,przejazd,asfalt
+1889,przejazd,asfalt
+1890,przejazd,asfalt
+1891,ciąg pieszo-rowerowy,asfalt
+1892,droga rowerowa,asfalt
+1893,droga rowerowa,asfalt
+1894,przejazd,asfalt
+1895,ciąg pieszo-rowerowy,asfalt
+1896,przejazd,asfalt
+1897,ciąg pieszo-rowerowy,asfalt
+1898,przejazd,asfalt
+1899,przejazd,asfalt
+1900,przejazd,asfalt
+1901,przejazd,asfalt
+1902,droga rowerowa,asfalt
+1903,droga rowerowa,asfalt
+1904,droga rowerowa,asfalt
+1905,przejazd,asfalt
+1906,droga rowerowa,asfalt
+1907,przejazd,asfalt
+1908,droga rowerowa,asfalt
+1909,przejazd,asfalt
+1910,droga rowerowa,asfalt
+1911,przejazd,asfalt
+1912,droga rowerowa,asfalt
+1913,przejazd,asfalt
+1914,przejazd,asfalt
+1915,droga rowerowa,asfalt
+1916,przejazd,asfalt
+1917,droga rowerowa,asfalt
+1918,przejazd,asfalt
+1919,droga rowerowa,asfalt
+1920,przejazd,asfalt
+1921,droga rowerowa,asfalt
+1922,przejazd,asfalt
+1924,droga rowerowa,asfalt
+1925,przejazd,asfalt
+1926,droga rowerowa,asfalt
+1927,przejazd,asfalt
+1928,droga rowerowa,asfalt
+1929,przejazd,asfalt
+1930,droga rowerowa,asfalt
+1931,droga rowerowa,asfalt
+1932,droga rowerowa,asfalt
+1933,przejazd,asfalt
+1934,droga rowerowa,asfalt
+1935,przejazd,asfalt
+1936,droga rowerowa,asfalt
+1937,przejazd,asfalt
+1938,droga rowerowa,asfalt
+1939,przejazd,asfalt
+1940,przejazd,asfalt
+1941,przejazd,asfalt
+1942,przejazd,asfalt
+1943,ciąg pieszo-rowerowy,asfalt
+1944,ciąg pieszo-rowerowy,asfalt
+1945,kontrapas,asfalt
+1946,inny,asfalt
+1947,przejazd,asfalt
+1948,inny,asfalt
+1949,inny,asfalt
+1950,droga rowerowa,asfalt
+1951,przejazd,asfalt
+1952,droga rowerowa,asfalt
+1953,przejazd,asfalt
+1954,droga rowerowa,asfalt
+1955,przejazd,asfalt
+1956,droga rowerowa,asfalt
+1957,przejazd,asfalt
+1958,droga rowerowa,asfalt
+1959,przejazd,asfalt
+1960,droga rowerowa,asfalt
+1961,przejazd,asfalt
+1962,droga rowerowa,asfalt
+1963,droga rowerowa,asfalt
+1964,przejazd,asfalt
+1965,droga rowerowa,asfalt
+1966,ciąg pieszo-rowerowy,asfalt
+1967,kontraruch,asfalt
+1968,kontraruch,asfalt
+1969,kontraruch,asfalt
+1970,kontraruch,asfalt
+1971,przejazd,asfalt
+1972,przejazd,asfalt
+1973,przejazd,asfalt
+1974,droga rowerowa,asfalt
+1975,droga rowerowa,asfalt
+1976,droga rowerowa,asfalt
+1977,droga rowerowa,asfalt
+1978,ciąg pieszo-rowerowy,asfalt
+1979,kontraruch,asfalt
+1980,kontraruch,asfalt
+1981,kontraruch,asfalt
+1982,kontraruch,asfalt
+1983,inny,asfalt
+1984,droga rowerowa,asfalt
+1985,droga rowerowa,asfalt
+1986,droga rowerowa,asfalt
+1987,droga rowerowa,asfalt
+1988,droga rowerowa,asfalt
+1989,droga rowerowa,asfalt
+1990,droga rowerowa,asfalt
+1991,droga rowerowa,asfalt
+1992,przejazd,asfalt
+1993,droga rowerowa,asfalt
+1994,droga rowerowa,asfalt
+1995,droga rowerowa,asfalt
+1996,droga rowerowa,asfalt
+1997,droga rowerowa,asfalt
+1998,droga rowerowa,asfalt
+1999,przejazd,asfalt
+2000,przejazd,asfalt
+2001,inny,asfalt
+2002,przejazd,asfalt
+2003,inny,asfalt
+2004,przejazd,asfalt
+2005,inny,asfalt
+2006,przejazd,asfalt
+2007,kontrapas,asfalt
+2008,kontrapas,asfalt
+2009,kontraruch,asfalt
+2010,kontraruch,asfalt
+2011,kontrapas,asfalt
+2012,kontraruch,asfalt
+2013,droga rowerowa,asfalt
+2014,chodnik dopuszczony do ruchu rowerowego,asfalt
+2015,przejazd,asfalt
+2016,chodnik dopuszczony do ruchu rowerowego,asfalt
+2017,kontrapas,asfalt
+2018,ciąg pieszo-rowerowy,asfalt
+2019,pas rowerowy,asfalt
+2020,ciąg pieszo-rowerowy,asfalt
+2021,kontrapas,asfalt
+2022,przejazd,asfalt
+2023,droga rowerowa,asfalt
+2024,droga rowerowa,asfalt
+2025,przejazd,asfalt
+2026,droga rowerowa,asfalt
+2027,droga rowerowa,asfalt
+2028,droga rowerowa,asfalt
+2029,przejazd,asfalt
+2030,droga rowerowa,asfalt
+2031,droga rowerowa,asfalt
+2032,droga rowerowa,asfalt
+2033,droga rowerowa,asfalt
+2034,droga rowerowa,asfalt
+2035,droga rowerowa,asfalt
+2036,przejazd,asfalt
+2037,droga rowerowa,asfalt
+2038,przejazd,asfalt
+2039,pas rowerowy,inna
+2040,pas rowerowy,asfalt
+2041,przejazd,asfalt
+2042,przejazd,asfalt
+2043,przejazd,asfalt
+2047,przejazd,asfalt
+2048,droga rowerowa,asfalt
+2049,droga rowerowa,asfalt
+2050,inny,asfalt
+2051,kontraruch,asfalt
+2052,ciąg pieszo-rowerowy,asfalt
+2053,przejazd,asfalt
+2054,przejazd,asfalt
+2055,droga rowerowa,asfalt
+2056,droga rowerowa,asfalt
+2057,przejazd,asfalt
+2058,przejazd,asfalt
+2059,droga rowerowa,asfalt
+2060,przejazd,asfalt
+2061,droga rowerowa,asfalt
+2062,przejazd,asfalt
+2063,droga rowerowa,asfalt
+2064,przejazd,asfalt
+2065,droga rowerowa,asfalt
+2066,przejazd,asfalt
+2067,droga rowerowa,asfalt
+2068,przejazd,asfalt
+2069,przejazd,asfalt
+2070,droga rowerowa,asfalt
+2071,droga rowerowa,asfalt
+2072,przejazd,asfalt
+2075,pas rowerowy,asfalt
+2076,kontraruch,asfalt
+2077,przejazd,asfalt
+2078,droga rowerowa,asfalt
+2079,przejazd,asfalt
+2080,przejazd,asfalt
+2081,przejazd,asfalt
+2082,droga rowerowa,asfalt
+2083,przejazd,asfalt
+2084,droga rowerowa,asfalt
+2085,przejazd,asfalt
+2086,droga rowerowa,asfalt
+2087,przejazd,asfalt
+2088,droga rowerowa,asfalt
+2089,przejazd,asfalt
+2090,ciąg pieszo-rowerowy,asfalt
+2091,przejazd,asfalt
+2092,droga rowerowa,asfalt
+2093,droga rowerowa,asfalt
+2094,przejazd,asfalt
+2095,przejazd,asfalt
+2096,przejazd,asfalt
+2097,ciąg pieszo-rowerowy,asfalt
+2098,droga rowerowa,asfalt
+2099,przejazd,asfalt
+2100,przejazd,asfalt
+2101,przejazd,asfalt
+2102,przejazd,asfalt
+2103,przejazd,asfalt
+2104,droga rowerowa,asfalt
+2105,przejazd,asfalt
+2106,przejazd,asfalt
+2107,droga rowerowa,asfalt
+2108,droga rowerowa,asfalt
+2109,przejazd,asfalt
+2110,inny,asfalt
+2111,inny,asfalt
+2112,inny,asfalt
+2113,przejazd,asfalt
+2114,przejazd,asfalt
+2115,przejazd,asfalt
+2116,droga rowerowa,asfalt
+2117,przejazd,asfalt
+2118,przejazd,asfalt
+2119,przejazd,asfalt
+2120,przejazd,asfalt
+2121,droga rowerowa,asfalt
+2122,droga rowerowa,asfalt
+2123,droga rowerowa,asfalt
+2124,przejazd,asfalt
+2125,droga rowerowa,asfalt
+2126,przejazd,asfalt
+2127,droga rowerowa,asfalt
+2128,przejazd,asfalt
+2129,droga rowerowa,asfalt
+2130,przejazd,asfalt
+2131,przejazd,asfalt
+2132,droga rowerowa,asfalt
+2133,B-1 T22,asfalt
+2134,ciąg pieszo-rowerowy,asfalt
+2135,B-1 T22,asfalt
+2136,droga rowerowa,asfalt
+2137,chodnik dopuszczony do ruchu rowerowego,asfalt
+2138,przejazd,asfalt
+2139,ciąg pieszo-rowerowy,asfalt
+2140,przejazd,asfalt
+2141,ciąg pieszo-rowerowy,asfalt
+2142,przejazd,asfalt
+2143,przejazd,asfalt
+2144,pas rowerowy,asfalt
+2145,droga rowerowa,asfalt
+2146,droga rowerowa,asfalt
+2147,przejazd,asfalt
+2148,ciąg pieszo-rowerowy,asfalt
+2149,droga rowerowa,asfalt
+2150,droga rowerowa,asfalt
+2151,przejazd,asfalt
+2152,ciąg pieszo-rowerowy,asfalt
+2153,droga rowerowa,asfalt
+2154,przejazd,asfalt
+2155,B-1 T22,asfalt
+2156,ciąg pieszo-rowerowy,asfalt
+2157,przejazd,asfalt
+2158,droga rowerowa,asfalt
+2159,przejazd,asfalt
+2160,ciąg pieszo-rowerowy,asfalt
+2161,przejazd,asfalt
+2162,droga rowerowa,asfalt
+2163,przejazd,asfalt
+2164,przejazd,asfalt
+2165,pas rowerowy,asfalt
+2166,przejazd,asfalt
+2167,droga rowerowa,asfalt
+2168,przejazd,asfalt
+2169,droga rowerowa,asfalt
+2170,przejazd,asfalt
+2171,droga rowerowa,asfalt
+2172,przejazd,asfalt
+2173,przejazd,asfalt
+2174,przejazd,asfalt
+2175,ciąg pieszo-rowerowy,asfalt
+2176,ciąg pieszo-rowerowy,asfalt
+2177,przejazd,asfalt
+2178,droga rowerowa,asfalt
+2179,przejazd,asfalt
+2180,droga rowerowa,asfalt
+2181,przejazd,asfalt
+2182,przejazd,asfalt
+2183,przejazd,asfalt
+2184,droga rowerowa,asfalt
+2185,przejazd,asfalt
+2186,droga rowerowa,asfalt
+2187,przejazd,asfalt
+2188,przejazd,asfalt
+2189,przejazd,asfalt
+2190,przejazd,asfalt
+2191,ciąg pieszo-rowerowy,asfalt
+2192,przejazd,asfalt
+2193,droga rowerowa,asfalt
+2194,przejazd,asfalt
+2195,droga rowerowa,asfalt
+2196,przejazd,asfalt
+2197,przejazd,asfalt
+2198,droga rowerowa,asfalt
+2199,droga rowerowa,asfalt
+2200,przejazd,asfalt
+2201,droga rowerowa,asfalt
+2202,przejazd,asfalt
+2203,droga rowerowa,asfalt
+2204,przejazd,asfalt
+2205,droga rowerowa,asfalt
+2206,przejazd,asfalt
+2207,ciąg pieszo-rowerowy,asfalt
+2208,przejazd,beton
+2209,przejazd,beton
+2210,przejazd,beton
+2211,przejazd,beton
+2212,ciąg pieszo-rowerowy,asfalt
+2213,przejazd,asfalt
+2214,przejazd,asfalt
+2215,inny,asfalt
+2216,przejazd,asfalt
+2217,ciąg pieszo-rowerowy,asfalt
+2218,przejazd,asfalt
+2219,przejazd,asfalt
+2220,przejazd,asfalt
+2221,droga rowerowa,asfalt
+2222,przejazd,asfalt
+2223,przejazd,asfalt
+2224,przejazd,asfalt
+2225,przejazd,asfalt
+2226,przejazd,asfalt
+2227,inny,inna
+2228,inny,asfalt
+2229,ciąg pieszo-rowerowy,asfalt
+2230,B-1 T22,asfalt
+2231,droga rowerowa,asfalt
+2232,droga rowerowa,asfalt
+2233,przejazd,asfalt
+2234,przejazd,asfalt
+2235,przejazd,asfalt
+2236,przejazd,asfalt
+2237,przejazd,asfalt
+2238,przejazd,asfalt
+2239,przejazd,asfalt
+2240,przejazd,asfalt
+2241,przejazd,asfalt
+2242,przejazd,asfalt
+2243,droga rowerowa,asfalt
+2244,inny,asfalt
+2245,droga rowerowa,asfalt
+2246,przejazd,asfalt
+2247,przejazd,asfalt
+2248,droga rowerowa,asfalt
+2249,przejazd,asfalt
+2250,przejazd,asfalt
+2251,przejazd,asfalt
+2252,przejazd,asfalt
+2253,przejazd,asfalt
+2254,przejazd,asfalt
+2255,ciąg pieszo-rowerowy,asfalt
+2256,przejazd,asfalt
+2257,droga rowerowa,asfalt
+2258,droga rowerowa,asfalt
+2259,przejazd,asfalt
+2260,droga rowerowa,asfalt
+2261,przejazd,asfalt
+2262,przejazd,asfalt
+2263,przejazd,asfalt
+2264,droga rowerowa,asfalt
+2265,przejazd,asfalt
+2266,droga rowerowa,asfalt
+2267,droga rowerowa,asfalt
+2268,przejazd,asfalt
+2269,przejazd,asfalt
+2270,przejazd,asfalt
+2271,przejazd,asfalt
+2272,przejazd,asfalt
+2273,przejazd,asfalt
+2274,przejazd,asfalt
+2275,przejazd,asfalt
+2276,przejazd,asfalt
+2277,przejazd,asfalt
+2278,przejazd,asfalt
+2279,przejazd,asfalt
+2280,przejazd,asfalt
+2281,przejazd,asfalt
+2282,przejazd,asfalt
+2283,przejazd,asfalt
+2284,przejazd,asfalt
+2285,przejazd,asfalt
+2286,przejazd,asfalt
+2287,przejazd,asfalt
+2288,przejazd,asfalt
+2289,przejazd,asfalt
+2290,przejazd,asfalt
+2291,przejazd,asfalt
+2292,przejazd,asfalt
+2293,droga rowerowa,asfalt
+2294,inny,asfalt
+2295,przejazd,asfalt
+2296,droga rowerowa,asfalt
+2297,przejazd,asfalt
+2298,droga rowerowa,asfalt
+2299,przejazd,asfalt
+2300,przejazd,asfalt
+2301,droga rowerowa,asfalt
+2302,przejazd,asfalt
+2303,przejazd,asfalt
+2304,droga rowerowa,asfalt
+2305,droga rowerowa,asfalt
+2306,przejazd,asfalt
+2307,przejazd,asfalt
+2308,ciąg pieszo-rowerowy,asfalt
+2309,droga rowerowa,asfalt
+2310,droga rowerowa,asfalt
+2311,droga rowerowa,asfalt
+2312,droga rowerowa,asfalt
+2313,inny,asfalt
+2314,ciąg pieszo-rowerowy,asfalt
+2315,inny,asfalt
+2316,droga rowerowa,asfalt
+2317,ciąg pieszo-rowerowy,asfalt
+2318,ciąg pieszo-rowerowy,asfalt
+2319,ciąg pieszo-rowerowy,nieutwardzona
+2320,droga rowerowa,asfalt
+2321,przejazd,asfalt
+2322,przejazd,asfalt
+2323,droga rowerowa,beton
+2324,przejazd,asfalt
+2325,droga rowerowa,asfalt
+2339,inny,asfalt
+2340,ciąg pieszo-rowerowy,asfalt
+2341,ciąg pieszo-rowerowy,asfalt
+2342,przejazd,asfalt
+2343,przejazd,asfalt
+2344,ciąg pieszo-rowerowy,asfalt
+2345,droga rowerowa,asfalt
+2346,przejazd,asfalt
+2349,droga rowerowa,asfalt
+2350,droga rowerowa,asfalt
+2351,droga rowerowa,asfalt
+2352,droga rowerowa,asfalt
+2353,przejazd,asfalt
+2354,przejazd,asfalt
+2355,droga rowerowa,asfalt
+2356,przejazd,asfalt
+2357,przejazd,asfalt
+2358,przejazd,asfalt
+2359,przejazd,asfalt
+2360,droga rowerowa,asfalt
+2361,przejazd,asfalt
+2362,droga rowerowa,asfalt
+2363,przejazd,asfalt
+2364,przejazd,asfalt
+2365,droga rowerowa,asfalt
+2366,przejazd,asfalt
+2367,przejazd,asfalt
+2368,droga rowerowa,asfalt
+2369,przejazd,asfalt
+2370,pas rowerowy,asfalt
+2371,przejazd,asfalt
+2372,przejazd,asfalt
+2373,droga rowerowa,asfalt
+2374,droga rowerowa,asfalt
+2375,droga rowerowa,asfalt
+2376,przejazd,asfalt
+2377,droga rowerowa,asfalt
+2378,przejazd,asfalt
+2379,droga rowerowa,asfalt
+2380,przejazd,asfalt
+2381,droga rowerowa,asfalt
+2382,przejazd,asfalt
+2383,droga rowerowa,asfalt
+2384,przejazd,asfalt
+2385,przejazd,asfalt
+2386,przejazd,asfalt
+2387,przejazd,asfalt
+2388,droga rowerowa,asfalt
+2389,przejazd,asfalt
+2390,pas rowerowy,asfalt
+2391,droga rowerowa,asfalt
+2392,droga rowerowa,asfalt
+2393,przejazd,asfalt
+2394,droga rowerowa,asfalt
+2395,droga rowerowa,asfalt
+2396,przejazd,asfalt
+2397,przejazd,asfalt
+2398,przejazd,asfalt
+2399,droga rowerowa,asfalt
+2400,droga rowerowa,asfalt
+2401,droga rowerowa,asfalt
+2402,przejazd,asfalt
+2403,przejazd,asfalt
+2404,droga rowerowa,asfalt
+2405,droga rowerowa,asfalt
+2406,przejazd,asfalt
+2407,przejazd,asfalt
+2408,droga rowerowa,asfalt
+2409,droga rowerowa,asfalt
+2410,przejazd,asfalt
+2411,ciąg pieszo-rowerowy,asfalt
+2412,przejazd,asfalt
+2413,droga rowerowa,asfalt
+2414,droga rowerowa,asfalt
+2415,przejazd,asfalt
+2416,przejazd,asfalt
+2417,przejazd,asfalt
+2418,droga rowerowa,asfalt
+2419,droga rowerowa,asfalt
+2420,droga rowerowa,asfalt
+2421,droga rowerowa,asfalt
+2422,droga rowerowa,asfalt
+2423,przejazd,asfalt
+2424,przejazd,asfalt
+2425,przejazd,asfalt
+2426,przejazd,asfalt
+2427,droga rowerowa,asfalt
+2428,droga rowerowa,asfalt
+2429,droga rowerowa,asfalt
+2430,droga rowerowa,asfalt
+2431,droga rowerowa,asfalt
+2432,przejazd,asfalt
+2433,droga rowerowa,asfalt
+2434,przejazd,asfalt
+2435,przejazd,asfalt
+2436,droga rowerowa,asfalt
+2437,droga rowerowa,asfalt
+2438,droga rowerowa,asfalt
+2439,przejazd,asfalt
+2440,droga rowerowa,asfalt
+2441,ciąg pieszo-rowerowy,asfalt
+2442,B-1 T22,asfalt
+2443,przejazd,asfalt
+2444,przejazd,asfalt
+2445,droga rowerowa,asfalt
+2446,droga rowerowa,asfalt
+2447,B-1 T22,asfalt
+2448,inny,asfalt
+2449,ciąg pieszo-rowerowy,asfalt
+2450,ciąg pieszo-rowerowy,asfalt
+2453,inny,alfalt
+2454,przejazd,alfalt
+2455,droga rowerowa,alfalt
+2456,droga rowerowa,alfalt
+2457,kontraruch,alfalt
+2458,kontraruch,alfalt
+2459,kontraruch,asfalt
+2460,kontraruch,asfalt
+2461,kontraruch,asfalt
+2462,droga rowerowa,asfalt
+2463,ciąg pieszo-rowerowy,asfalt
+2464,droga rowerowa,asfalt
+2465,przejazd,asfalt
+2466,droga rowerowa,alfalt
+2467,ciąg pieszo-rowerowy,asfalt
+2468,przejazd,asfalt
+2469,ciąg pieszo-rowerowy,alfalt
+2470,droga rowerowa,asfalt
+2471,droga rowerowa,asfalt
+2472,przejazd,beton
+2473,droga rowerowa,asfalt
+2474,przejazd,asfalt
+2477,droga rowerowa,asfalt
+2478,droga rowerowa,asfalt
+2479,droga rowerowa,asfalt
+2480,droga rowerowa,asfalt
+2481,przejazd,asfalt
+2482,przejazd,asfalt
+2486,droga rowerowa,asfalt
+2487,droga rowerowa,asfalt
+2488,droga rowerowa,asfalt
+2489,kontraruch,asfalt
+2490,kontraruch,asfalt
+2491,kontraruch,asfalt
+2492,kontraruch,asfalt
+2494,droga rowerowa,alfalt
+2495,ciąg pieszo-rowerowy,asfalt
+2496,droga rowerowa,asfalt
+2497,droga rowerowa,asfalt
+2498,droga rowerowa,asfalt
+2499,droga rowerowa,asfalt
+2500,droga rowerowa,asfalt
+2501,droga rowerowa,asfalt
+2502,droga rowerowa,asfalt
+2503,droga rowerowa,asfalt
+2504,droga rowerowa,asfalt
+2505,droga rowerowa,asfalt
+2506,droga rowerowa,asfalt
+2507,droga rowerowa,asfalt
+2508,droga rowerowa,asfalt
+2509,droga rowerowa,asfalt
+2510,przejazd,asfalt
+2511,przejazd,asfalt
+2512,przejazd,asfalt
+2513,przejazd,asfalt
+2514,przejazd,asfalt
+2515,przejazd,asfalt
+2516,droga rowerowa,asfalt
+2519,droga rowerowa,asfalt
+2520,przejazd,asfalt
+2521,droga rowerowa,asfalt
+2522,ciąg pieszo-rowerowy,asfalt
+2523,ciąg pieszo-rowerowy,asfalt
+2525,inny,asfalt
+2526,droga rowerowa,asfalt
+2528,przejazd,asfalt
+2529,droga rowerowa,asfalt
+2530,droga rowerowa,asfalt
+2531,droga rowerowa,asfalt
+2532,droga rowerowa,asfalt
+2533,droga rowerowa,asfalt
+2534,droga rowerowa,asfalt
+2535,droga rowerowa,asfalt
+2536,ciąg pieszo-rowerowy,alfalt
+2537,ciąg pieszo-rowerowy,asfalt
+2538,przejazd,asfalt
+2539,ciąg pieszo-rowerowy,asfalt
+2540,kontrapas,asfalt
+2541,kontraruch,asfalt
+2542,chodnik dopuszczony do ruchu rowerowego,asfalt
+2546,przejazd,
+2547,przejazd,
+2548,droga rowerowa,
+2716,droga rowerowa,asfalt
+2723,przejazd,asfalt
+2733,przejazd,asfalt
+2734,droga rowerowa,asfalt
+2735,przejazd,asfalt
+2738,przejazd,asfalt
+2739,droga rowerowa,asfalt
+2740,przejazd,asfalt
+2741,droga rowerowa,asfalt
+2742,przejazd,asfalt
+2746,przejazd,asfalt
+2747,droga rowerowa,asfalt
+2748,przejazd,asfalt
+2749,droga rowerowa,asfalt
+2750,przejazd,asfalt
+2751,przejazd,asfalt
+2752,droga rowerowa,asfalt
+2753,przejazd,asfalt
+2754,droga rowerowa,asfalt
+2756,przejazd,asfalt
+2757,droga rowerowa,asfalt
+2758,przejazd,asfalt
+2759,przejazd,asfalt
+2760,droga rowerowa,asfalt
+2761,przejazd,asfalt
+2762,droga rowerowa,asfalt
+2766,przejazd,asfalt
+2767,droga rowerowa,asfalt
+2768,przejazd,asfalt
+2769,droga rowerowa,asfalt
+2770,przejazd,asfalt
+2772,przejazd,asfalt
+2773,droga rowerowa,asfalt
+2777,przejazd,asfalt
+2778,droga rowerowa,asfalt
+2779,przejazd,asfalt
+2780,droga rowerowa,asfalt
+2781,przejazd,asfalt
+2783,przejazd,asfalt
+2784,droga rowerowa,asfalt
+2786,przejazd,asfalt
+2787,droga rowerowa,asfalt
+2788,przejazd,asfalt
+2789,droga rowerowa,asfalt
+2790,przejazd,asfalt
+2791,droga rowerowa,asfalt
+2792,przejazd,asfalt
+2795,droga rowerowa,asfalt
+2797,przejazd,asfalt
+2798,droga rowerowa,asfalt
+2799,przejazd,asfalt
+2802,przejazd,asfalt
+2803,droga rowerowa,asfalt
+2804,przejazd,asfalt
+2806,przejazd,asfalt
+2807,droga rowerowa,asfalt
+2808,przejazd,asfalt
+2809,droga rowerowa,asfalt
+2811,przejazd,asfalt
+2812,droga rowerowa,asfalt
+2813,przejazd,asfalt
+2815,przejazd,asfalt
+2816,droga rowerowa,asfalt
+2817,droga rowerowa,asfalt
+2818,przejazd,asfalt
+2819,droga rowerowa,asfalt
+2820,przejazd,asfalt
+2821,droga rowerowa,asfalt
+2822,przejazd,asfalt
+2823,droga rowerowa,asfalt
+2824,przejazd,asfalt
+2825,droga rowerowa,asfalt
+2827,droga rowerowa,asfalt
+2828,przejazd,asfalt
+2829,droga rowerowa,asfalt
+2830,przejazd,asfalt
+2831,przejazd,asfalt
+2832,droga rowerowa,asfalt
+2833,droga rowerowa,asfalt
+2835,przejazd,asfalt
+2836,droga rowerowa,asfalt
+2837,przejazd,asfalt
+2838,droga rowerowa,asfalt
+2839,przejazd,asfalt
+2840,przejazd,asfalt
+2841,droga rowerowa,asfalt
+2842,przejazd,asfalt
+2843,droga rowerowa,asfalt
+2844,przejazd,asfalt
+2845,droga rowerowa,asfalt
+2846,droga rowerowa,asfalt
+2847,przejazd,asfalt
+2848,droga rowerowa,asfalt
+2849,przejazd,asfalt
+2850,przejazd,asfalt
+2851,droga rowerowa,asfalt
+2852,przejazd,asfalt
+2854,droga rowerowa,asfalt
+2855,przejazd,asfalt
+2856,droga rowerowa,asfalt
+2857,przejazd,asfalt
+2858,droga rowerowa,asfalt
+2859,droga rowerowa,asfalt
+2860,przejazd,asfalt
+2861,droga rowerowa,asfalt
+2862,przejazd,asfalt
+2863,droga rowerowa,asfalt
+2864,przejazd,asfalt
+2865,droga rowerowa,asfalt
+2866,przejazd,asfalt
+2867,droga rowerowa,asfalt
+2868,droga rowerowa,asfalt
+2869,przejazd,asfalt
+2870,droga rowerowa,asfalt
+2871,przejazd,asfalt
+2873,droga rowerowa,asfalt
+2874,droga rowerowa,asfalt
+2875,droga rowerowa,asfalt
+2876,przejazd,asfalt
+2877,droga rowerowa,asfalt
+2878,przejazd,asfalt
+2879,droga rowerowa,asfalt
+2880,przejazd,asfalt
+2881,droga rowerowa,asfalt
+2882,przejazd,asfalt
+2883,droga rowerowa,asfalt
+2884,przejazd,asfalt
+2885,droga rowerowa,asfalt
+2886,przejazd,asfalt
+2887,droga rowerowa,asfalt
+2888,przejazd,asfalt
+2889,droga rowerowa,asfalt
+2891,przejazd,asfalt
+2892,droga rowerowa,asfalt
+2895,przejazd,asfalt
+2896,droga rowerowa,asfalt
+2897,przejazd,asfalt
+2898,droga rowerowa,asfalt
+2899,przejazd,asfalt
+2900,droga rowerowa,asfalt
+2901,przejazd,asfalt
+2902,droga rowerowa,asfalt
+2903,przejazd,asfalt
+2904,droga rowerowa,asfalt
+2906,przejazd,asfalt
+2907,droga rowerowa,asfalt
+2908,przejazd,asfalt
+2909,droga rowerowa,asfalt
+2910,przejazd,asfalt
+2912,przejazd,asfalt
+2913,droga rowerowa,asfalt
+2915,przejazd,asfalt
+2916,droga rowerowa,asfalt
+2917,przejazd,asfalt
+2918,droga rowerowa,asfalt
+2919,przejazd,asfalt
+2920,przejazd,asfalt
+2921,droga rowerowa,asfalt
+2924,przejazd,asfalt
+2925,droga rowerowa,asfalt
+2926,przejazd,asfalt
+2927,droga rowerowa,asfalt
+2928,przejazd,asfalt
+2929,droga rowerowa,asfalt
+2930,droga rowerowa,asfalt
+2931,ciąg pieszo-rowerowy,asfalt
+2935,kontraruch,asfalt
+2936,kontraruch,asfalt
+2937,przejazd,
+2938,droga rowerowa,asfalt
+2939,droga rowerowa,
+2940,przejazd,
+2941,droga rowerowa,asfalt
+2943,przejazd,
+2944,droga rowerowa,asfalt
+2945,przejazd,asfalt
+2946,ciąg pieszo-rowerowy,asfalt
+2947,,
+2948,,
+2949,droga rowerowa,
+2950,droga rowerowa,asfalt
+2951,ciąg pieszo-rowerowy,asfalt
+2952,ciąg pieszo-rowerowy,asfalt
+2953,przejazd,asfalt
+2954,ciąg pieszo-rowerowy,asfalt
+2955,ciąg pieszo-rowerowy,asfalt
+2956,przejazd,asfalt
