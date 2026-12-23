@@ -185,13 +185,13 @@ theme_vi <- function(base_size = 10, base_family = vi_font, grid = c("y", "x", "
       panel.background   = ggplot2::element_rect(fill = vi_ink$surface, colour = NA),
       text               = ggplot2::element_text(colour = vi_ink$text),
       # save_vi() wraps title, subtitle and caption to the image width.
-      plot.title         = ggplot2::element_text(size = ggplot2::rel(1.2), face = "bold",
+      plot.title         = ggplot2::element_text(size = ggplot2::rel(1), face = "bold",
                                                  lineheight = 1.1,
                                                  margin = ggplot2::margin(b = 2)),
       plot.subtitle      = ggplot2::element_text(colour = vi_ink$secondary,
-                                                 size = ggplot2::rel(0.9),
+                                                 size = ggplot2::rel(0.75),
                                                  lineheight = 1.2,
-                                                 margin = ggplot2::margin(b = 8)),
+                                                 margin = ggplot2::margin(b = 6)),
       # Sources and data details: small but readable.
       plot.caption       = ggplot2::element_text(colour = vi_ink$secondary,
                                                  size = ggplot2::rel(0.65), hjust = 0,
@@ -207,14 +207,14 @@ theme_vi <- function(base_size = 10, base_family = vi_font, grid = c("y", "x", "
       panel.grid.major.x = if (grid %in% c("x", "both")) hair else blank,
       panel.grid.major.y = if (grid %in% c("y", "both")) hair else blank,
       strip.text         = ggplot2::element_text(colour = vi_ink$text, face = "bold",
-                                                 hjust = 0),
+                                                 size = ggplot2::rel(0.7), hjust = 0),
       legend.position    = "top",
       legend.justification = "left",
       legend.location    = "plot",
       legend.title       = ggplot2::element_text(colour = vi_ink$secondary),
       legend.text        = ggplot2::element_text(colour = vi_ink$secondary),
       legend.margin      = ggplot2::margin(0, 0, 0, 0),
-      plot.margin        = ggplot2::margin(12, 20, 6, 16)
+      plot.margin        = ggplot2::margin(10, 20, 6, 16)
     )
 }
 
@@ -299,8 +299,8 @@ vi_footer_height <- 0.22  # inches, below the plot
     if (is.numeric(v)) v else fallback
   }
   spec <- list(
-    title    = list(size = size_of("plot.title", 12), bold = TRUE),
-    subtitle = list(size = size_of("plot.subtitle", 9), bold = FALSE),
+    title    = list(size = size_of("plot.title", 10), bold = TRUE),
+    subtitle = list(size = size_of("plot.subtitle", 7.5), bold = FALSE),
     caption  = list(size = size_of("plot.caption", 6.5), bold = FALSE)
   )
   if (inherits(plot, "patchwork")) {

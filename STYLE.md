@@ -134,8 +134,9 @@ automatically.
 
 | Element | Size (base 10 pt) | Content |
 |---------|-------------------|---------|
-| Title | 12 pt bold | The finding, key information only: a few words |
-| Subtitle | 9 pt | What is plotted and the units; brief |
+| Title | 10 pt bold | The finding, key information only: a few words |
+| Subtitle | 7.5 pt | What is plotted and the units; brief |
+| Panel and facet titles | 7–8 pt bold | Facet strips use 7 pt; for patchwork panel titles add `theme(plot.title = element_text(size = rel(0.8)))` |
 | Caption | 6.5 pt | Sources and data details: small but readable |
 | Footer | 6 pt italic | Added by `save_vi()` |
 
