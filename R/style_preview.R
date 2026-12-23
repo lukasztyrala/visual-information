@@ -21,8 +21,8 @@ preview <- function(style) {
     mutate(variable = factor(series[as.character(variable)], levels = series))
 
   # Panel titles sit below the sheet title in size.
-  panel_titles <- theme(plot.title = element_text(size = rel(0.8)),
-                        plot.subtitle = element_text(size = rel(0.7)))
+  panel_titles <- theme(plot.title = element_text(size = rel(0.6)),
+                        plot.subtitle = element_text(size = rel(0.5)))
 
   p_cat <- ggplot(econ, aes(date, value01, colour = variable)) +
     geom_line(linewidth = vi_mark$line) +

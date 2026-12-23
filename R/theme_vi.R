@@ -173,7 +173,7 @@ theme_vi <- function(base_size = 10, base_family = vi_font, grid = c("y", "x", "
       # Geoms (text labels, points, lines) default to the style's font and inks.
       geom = ggplot2::element_geom(
         ink = vi_ink$text, paper = vi_ink$surface, accent = vi_ink$accent,
-        family = base_family, fontsize = base_size * 0.8
+        family = base_family, fontsize = base_size * 0.6
       ),
       # Unscaled colour/fill mappings use the style's palettes automatically.
       palette.colour.discrete   = unname(vi_pal),
@@ -185,34 +185,38 @@ theme_vi <- function(base_size = 10, base_family = vi_font, grid = c("y", "x", "
       panel.background   = ggplot2::element_rect(fill = vi_ink$surface, colour = NA),
       text               = ggplot2::element_text(colour = vi_ink$text),
       # save_vi() wraps title, subtitle and caption to the image width.
-      plot.title         = ggplot2::element_text(size = ggplot2::rel(1), face = "bold",
+      plot.title         = ggplot2::element_text(size = ggplot2::rel(0.7), face = "bold",
                                                  lineheight = 1.1,
                                                  margin = ggplot2::margin(b = 2)),
       plot.subtitle      = ggplot2::element_text(colour = vi_ink$secondary,
-                                                 size = ggplot2::rel(0.75),
+                                                 size = ggplot2::rel(0.55),
                                                  lineheight = 1.2,
-                                                 margin = ggplot2::margin(b = 6)),
+                                                 margin = ggplot2::margin(b = 5)),
       # Sources and data details: small but readable.
       plot.caption       = ggplot2::element_text(colour = vi_ink$secondary,
-                                                 size = ggplot2::rel(0.65), hjust = 0,
+                                                 size = ggplot2::rel(0.5), hjust = 0,
                                                  lineheight = 1.25,
-                                                 margin = ggplot2::margin(t = 8)),
+                                                 margin = ggplot2::margin(t = 6)),
       plot.title.position   = "plot",
       plot.caption.position = "plot",
-      axis.text          = ggplot2::element_text(colour = vi_ink$secondary),
+      # values and labels 6 pt, axis titles 6.5 pt: below the 7 pt title
+      axis.text          = ggplot2::element_text(colour = vi_ink$secondary,
+                                                 size = ggplot2::rel(0.6)),
       axis.title         = ggplot2::element_text(colour = vi_ink$secondary,
-                                                 size = ggplot2::rel(0.9)),
+                                                 size = ggplot2::rel(0.65)),
       axis.ticks         = blank,
       panel.grid.minor   = blank,
       panel.grid.major.x = if (grid %in% c("x", "both")) hair else blank,
       panel.grid.major.y = if (grid %in% c("y", "both")) hair else blank,
       strip.text         = ggplot2::element_text(colour = vi_ink$text, face = "bold",
-                                                 size = ggplot2::rel(0.7), hjust = 0),
+                                                 size = ggplot2::rel(0.6), hjust = 0),
       legend.position    = "top",
       legend.justification = "left",
       legend.location    = "plot",
-      legend.title       = ggplot2::element_text(colour = vi_ink$secondary),
-      legend.text        = ggplot2::element_text(colour = vi_ink$secondary),
+      legend.title       = ggplot2::element_text(colour = vi_ink$secondary,
+                                                 size = ggplot2::rel(0.6)),
+      legend.text        = ggplot2::element_text(colour = vi_ink$secondary,
+                                                 size = ggplot2::rel(0.6)),
       legend.margin      = ggplot2::margin(0, 0, 0, 0),
       plot.margin        = ggplot2::margin(10, 20, 6, 16)
     )
@@ -258,7 +262,7 @@ vi_formats <- list(
   "9x16" = c(width = 1080, height = 1920)
 )
 vi_dpi <- 240
-vi_footer_height <- 0.22  # inches, below the plot
+vi_footer_height <- 0.18  # inches, below the plot
 
 # Greedy word wrap measured with the chart font, so text never runs off the image.
 .vi_wrap <- function(text, size, bold = FALSE, max_pt) {
@@ -299,9 +303,9 @@ vi_footer_height <- 0.22  # inches, below the plot
     if (is.numeric(v)) v else fallback
   }
   spec <- list(
-    title    = list(size = size_of("plot.title", 10), bold = TRUE),
-    subtitle = list(size = size_of("plot.subtitle", 7.5), bold = FALSE),
-    caption  = list(size = size_of("plot.caption", 6.5), bold = FALSE)
+    title    = list(size = size_of("plot.title", 7), bold = TRUE),
+    subtitle = list(size = size_of("plot.subtitle", 5.5), bold = FALSE),
+    caption  = list(size = size_of("plot.caption", 5), bold = FALSE)
   )
   if (inherits(plot, "patchwork")) {
     for (k in names(spec)) {
@@ -323,7 +327,7 @@ vi_footer_height <- 0.22  # inches, below the plot
 
 # Draws the footer band: a hairline rule, then ✏︎ website on the left and
 # ❋ repository on the right, small, in the style's footer ink.
-.vi_draw_footer <- function(left = 16, right = 20, size = 6) {
+.vi_draw_footer <- function(left = 16, right = 20, size = 5) {
   pad_l <- grid::unit(left, "pt")
   pad_r <- grid::unit(1, "npc") - grid::unit(right, "pt")
   gap <- grid::unit(size * 0.45, "pt")

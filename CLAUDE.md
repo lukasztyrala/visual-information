@@ -97,7 +97,7 @@ whole repo. Charts carry the visual identity of
     "Average highway mpg by vehicle class".
   - Don't use introductory sentences, and don't repeat what the axes say.
 - **Sources and data details go in the caption**, which theme_vi() renders
-  small (6.5 pt) but readable: source, years, sample notes, caveats.
+  small (5 pt) but readable: source, years, sample notes, caveats.
 - **Colour by job.** Use the active style's tokens and never hard-code hex
   values in a project:
   - Categorical: `vi_pal` slots in order. Unscaled `colour`/`fill` mappings
