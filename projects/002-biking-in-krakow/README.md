@@ -15,7 +15,7 @@ day of the week shape riding past them.
 
 ### Day of week by season
 
-![Weekends belong to the riverside routes: map of Kraków with 20 bike counters, each linked to a bar chart of average daily bikes Monday to Sunday in each season, in shades of blue on the same scale as the first map](output/03-weekdays-by-season-16x9.png)
+![Weekends belong to the riverside routes: map of Kraków with 20 bike counters, each linked to a bar chart of average daily bikes Monday to Sunday in each season, in shades of blue on the same scale as the first map, with each season's drop against the busiest season](output/03-weekdays-by-season-16x9.png)
 <sub>Vertical 9:16: [03-weekdays-by-season-9x16.png](output/03-weekdays-by-season-9x16.png)</sub>
 
 ## Run
@@ -72,8 +72,10 @@ The 2026 change on 2025 sums the months both years have (6 or more; 10 or 11
 here). The highest and lowest year compare each month with that month's
 average over all years, so a year missing a month still ranks fairly; only
 years with 9 or more months and counters with 3 or more such years are
-marked, and the current year is not marked again. Seasons are meteorological:
-spring is Mar–May.</sub>
+marked, and the current year is not marked again. The percentage above a
+season compares its average day, all days combined, with the counter's busiest
+season (summer at all 19 counters with more than one season); winter rides 65–90%
+below it. Seasons are meteorological: spring is Mar–May.</sub>
 
 ---
 
