@@ -209,17 +209,28 @@ place_insets <- function(px, py, sx, sy, w, h, pitch, hug_weight = 4, kicks = 15
 }
 
 # Map extent, slots and chart positions for one format. Sizes in inches; the
-# tall format has height to spare, so its charts are taller.
+# tall format has height to spare, so its charts are taller. Both maps use one
+# layout, fitted to the smaller of their panels (`map_labels`, set before the
+# first map); a map with more room shows a little more of the city around it.
 layout_cache <- list()
-map_layout <- function(fmt, labels, inset_w = 0.95, inset_h = if (fmt == "9x16") 0.66 else 0.58,
+map_layout <- function(fmt, labels, inset_w = 0.95, inset_h = if (fmt == "9x16") 0.64 else 0.58,
                        gap = 0.06, legend_slots = 2) {
-  avail <- panel_inches(fmt, labels)
+  own <- panel_inches(fmt, labels)
+  avail <- Reduce(pmin, lapply(map_labels, function(l) panel_inches(fmt, l)))
   key <- paste(fmt, round(avail, 3), collapse = " ")
-  if (!is.null(layout_cache[[key]])) {
-    lay <- layout_cache[[key]]
-    lay$labels <- labels
-    return(lay)
+  lay <- layout_cache[[key]]
+  if (is.null(lay)) {
+    lay <- new_layout(fmt, avail, inset_w, inset_h, gap, legend_slots)
+    layout_cache[[key]] <<- lay
   }
+  mid <- c(mean(lay$ext[c("xmin", "xmax")]), mean(lay$ext[c("ymin", "ymax")]))
+  lay$ext <- c(xmin = mid[1] - own[["w"]] * lay$s / 2, xmax = mid[1] + own[["w"]] * lay$s / 2,
+               ymin = mid[2] - own[["h"]] * lay$s / 2, ymax = mid[2] + own[["h"]] * lay$s / 2)
+  lay$labels <- labels
+  lay
+}
+
+new_layout <- function(fmt, avail, inset_w, inset_h, gap, legend_slots) {
   s <- 1.02 * max((city_box[["xmax"]] - city_box[["xmin"]]) / avail[["w"]],
                   (city_box[["ymax"]] - city_box[["ymin"]]) / avail[["h"]])  # metres per inch
   # centre on the counters, as far as the whole city stays in the frame
@@ -271,15 +282,15 @@ map_layout <- function(fmt, labels, inset_w = 0.95, inset_h = if (fmt == "9x16")
            xmin = cx - w / 2, xmax = cx + w / 2, ymin = cy - h / 2, ymax = cy + h / 2,
            ax = placed$ax, ay = placed$ay)
 
-  lay <- list(ext = ext, s = s, insets = insets, legend = legend, labels = labels)
-  layout_cache[[key]] <<- lay
-  lay
+  list(ext = ext, s = s, insets = insets, legend = legend)
 }
 
 # ---- Charts over the map: drawing ----------------------------------------------
 
-name_pt  <- 5.8   # counter names, legend text
-value_pt <- 5.2   # scale values in the charts
+name_pt   <- 5     # counter names
+small_pt  <- 4.5   # scale values, years and change in the charts
+legend_pt <- 5.2   # legend text
+route_col <- tint(vi_pal[["teal"]], 0.45)  # bike routes, quietly
 
 # Streets lightly, water, railways quietly, bike routes in `routes` (NULL: none).
 base_map <- function(routes = NULL) {
@@ -289,18 +300,20 @@ base_map <- function(routes = NULL) {
     geom_sf(data = water, fill = vi_seq[["200"]], colour = NA),
     geom_sf(data = rivers, colour = vi_seq[["300"]], linewidth = 0.3),
     geom_sf(data = rail, colour = vi_ink$muted, linewidth = 0.15),
-    if (!is.null(routes)) geom_sf(data = cycleways, colour = routes, linewidth = 0.2),
+    if (!is.null(routes)) geom_sf(data = cycleways, colour = routes, linewidth = 0.15),
     geom_sf(data = boundary, fill = NA, colour = vi_ink$axis, linewidth = 0.35)
   )
 }
 
-# Plotting area inside each chart, in map units.
+# Plotting area inside each chart, in map units. Every chart over the map, on
+# both maps, shares one y scale: 0 to `y_top` bikes a day.
 inset_area <- function(lay) {
   pad <- 0.05 * lay$s
   lay$insets |>
     transmute(counter, px0 = xmin + pad, px1 = xmax - pad,
-              py0 = ymin + pad, py1 = ymax - 0.13 * lay$s)
+              py0 = ymin + pad, py1 = ymax - 0.12 * lay$s)
 }
+y_at <- function(value, py0, py1) py0 + value / y_top * (py1 - py0)
 
 # Leader lines, chart backgrounds and counter names.
 inset_frames <- function(lay) {
@@ -317,16 +330,21 @@ inset_frames <- function(lay) {
   )
 }
 
-# Baseline and a top gridline in each chart, its value at the right.
+# Baseline and the shared gridlines in each chart. The scale is the same in
+# every chart, so the legend gives its values once.
 inset_axes <- function(area) {
+  grid <- tidyr::crossing(area, value = y_grid) |>
+    mutate(y = y_at(value, py0, py1))
   list(
-    geom_segment(data = area, aes(px0, py1, xend = px1, yend = py1),
+    geom_segment(data = grid, aes(px0, y, xend = px1, yend = y),
                  colour = vi_ink$grid, linewidth = 0.2),
-    geom_text(data = area, aes(px1, py1, label = lab_k(top)), hjust = 1, vjust = 1.35,
-              family = vi_font, size = pt(value_pt), colour = vi_ink$secondary),
     geom_segment(data = area, aes(px0, py0, xend = px1, yend = py0),
                  colour = vi_ink$axis, linewidth = 0.2)
   )
+}
+grid_key <- function(row) {
+  tibble(row = row, kind = "line", colour = list(vi_ink$grid), size = 0.5,
+         label = paste0("Gridlines: ", paste(lab_k(y_grid), collapse = ", ")))
 }
 
 counter_dots <- function() {
@@ -335,13 +353,15 @@ counter_dots <- function() {
 }
 
 # Legend in the legend block, one key per row. `items`: row, kind
-# (line, tick, dot, swatch, ramp), colour (a list for ramp), size, label.
+# (line, tick, dot, swatch, pair, ramp, text), colour (a list for pair and ramp), size,
+# key (the text shown as the key, for text), label.
 legend_block <- function(lay, items) {
   s <- lay$s
   b <- lay$legend
   x0 <- b[["xmin"]] + 0.06 * s
   key_w <- 0.13 * s
   row_h <- min(0.11 * s, (b[["ymax"]] - b[["ymin"]] - 0.12 * s) / max(items$row))
+  if (!"key" %in% names(items)) items$key <- NA_character_
   items <- items |>
     mutate(y = b[["ymax"]] - 0.1 * s - (row - 1) * row_h,
            lx = x0 + key_w + 0.05 * s)
@@ -353,7 +373,13 @@ legend_block <- function(lay, items) {
              xmax = xmin + key_w * 1.6 / length(cols) * 0.8,
              y = ramp$y)
   } else tibble(xmin = numeric(), xmax = numeric(), y = numeric(), colour = character())
-  flat <- filter(items, kind != "ramp") |> mutate(colour = unlist(colour))
+  # pair: two half-width swatches side by side
+  halves <- filter(items, kind == "pair")
+  halves <- if (nrow(halves)) {
+    tidyr::unnest_longer(halves, colour, indices_to = "half") |>
+      mutate(xmin = x0 + (half - 1) * key_w / 2, xmax = xmin + key_w / 2 - 0.012 * s)
+  } else tibble(xmin = numeric(), xmax = numeric(), y = numeric(), colour = character())
+  flat <- filter(items, !kind %in% c("ramp", "pair")) |> mutate(colour = unlist(colour))
   list(
     annotate("rect", xmin = b[["xmin"]], xmax = b[["xmax"]], ymin = b[["ymin"]], ymax = b[["ymax"]],
              fill = vi_ink$surface, alpha = 0.92, colour = vi_ink$grid, linewidth = 0.2),
@@ -369,9 +395,13 @@ legend_block <- function(lay, items) {
                   fill = colour)),
     geom_rect(data = steps, aes(xmin = xmin, xmax = xmax, ymin = y - 0.03 * s, ymax = y + 0.03 * s,
                                 fill = colour)),
+    geom_rect(data = halves, aes(xmin = xmin, xmax = xmax, ymin = y - 0.03 * s, ymax = y + 0.03 * s,
+                                 fill = colour)),
+    geom_text(data = filter(items, kind == "text"), aes(x0, y, label = key),
+              hjust = 0, vjust = 0.5, family = vi_font, size = pt(legend_pt), colour = vi_ink$text),
     geom_text(data = mutate(items, lx = if_else(kind == "ramp", x0 + key_w * 1.6 + 0.04 * s, lx)),
               aes(lx, y, label = label), hjust = 0, vjust = 0.5,
-              family = vi_font, size = pt(name_pt), colour = vi_ink$secondary)
+              family = vi_font, size = pt(legend_pt), colour = vi_ink$secondary)
   )
 }
 
@@ -397,7 +427,7 @@ finish_map <- function(p, lay) {
     theme_vi_map()
 }
 
-# ---- 1. Where the counters are, and each year's riding ------------------------
+# ---- Data for the charts over the map --------------------------------------------
 
 monthly <- counts |>
   group_by(counter, year, month) |>
@@ -407,6 +437,27 @@ monthly <- counts |>
   group_by(counter, year) |>
   complete(month = 1:12) |>
   ungroup()
+
+season_levels <- c("Spring", "Summer", "Autumn", "Winter")
+weekly <- counts |>
+  mutate(
+    season = factor(case_when(
+      month %in% 3:5  ~ "Spring",
+      month %in% 6:8  ~ "Summer",
+      month %in% 9:11 ~ "Autumn",
+      TRUE            ~ "Winter"
+    ), levels = season_levels),
+    wday = wday(date, week_start = 1)
+  ) |>
+  group_by(counter, season, wday) |>
+  summarise(avg = mean(count), .groups = "drop")
+
+# One y scale for every chart on both maps, gridlines every 2k.
+y_top  <- ceiling(max(c(monthly$avg, weekly$avg), na.rm = TRUE) / 100) * 100
+y_grid <- seq(2000, y_top, by = 2000)
+message("Shared y scale: 0 to ", y_top, " bikes a day")
+
+# ---- 1. Where the counters are, and each year's riding ------------------------
 
 full_year <- counters$counter[counters$valid_days >= 365]
 peaks <- monthly |>
@@ -426,49 +477,128 @@ year_cols <- c(
   vi_seq[["700"]]
 )
 names(year_cols) <- years
+high_col <- vi_pal[["ochre"]]
+low_col  <- vi_pal[["red"]]
+
+# Highest and lowest year: each month's average against that month's average
+# over all years, so years with a missing month compare fairly. Years with 9 or
+# more months, counters with 3 or more such years. The current year is
+# highlighted already, so it is not marked again.
+extremes <- monthly |>
+  filter(!is.na(avg)) |>
+  group_by(counter, month) |>
+  mutate(rel = avg / mean(avg)) |>
+  group_by(counter, year) |>
+  summarise(months = n(), index = mean(rel), .groups = "drop") |>
+  filter(months >= 9) |>
+  group_by(counter) |>
+  filter(n() >= 3) |>
+  summarise(high = year[which.max(index)], low = year[which.min(index)]) |>
+  pivot_longer(c(high, low), names_to = "mark", values_to = "year") |>
+  filter(year != last_year)
+
+# Current year against the year before, over the months both have (6 or more).
+change <- monthly |>
+  filter(year %in% c(last_year - 1, last_year), !is.na(avg)) |>
+  mutate(when = if_else(year == last_year, "now", "before")) |>
+  select(counter, month, when, avg) |>
+  pivot_wider(names_from = when, values_from = avg) |>
+  filter(!is.na(now), !is.na(before)) |>
+  group_by(counter) |>
+  summarise(months = n(), change = sum(now) / sum(before) - 1) |>
+  filter(months >= 6) |>
+  mutate(label = sub("-", "\u2212", sprintf("%+.0f%%", 100 * change)))
+message(last_year, " vs ", last_year - 1, ": ",
+        paste(change$counter, change$label, collapse = ", "))
 
 labels_1 <- labs(
   title = "Riding peaks in June at 17 of 18 counters",
   subtitle = "Average daily bikes, Jan–Dec, one line per year",
   caption = paste(
     "Peak counted at the 18 counters with a full year of data.",
-    "Months with under 10 valid days and counter outages left out.",
+    sprintf("Change: %d vs %d, same months.", last_year, last_year - 1),
+    "Highest and lowest year: against each month's average, years with 9+ months.",
+    "Months under 10 valid days and outages left out.",
     "Bora-Komorowskiego stopped in Jan 2026.", approx_note, source_note, osm_note
   )
 )
+# The seasons map, set here so both maps can share one layout.
+labels_3 <- labs(
+  title = "Weekends belong to the riverside routes",
+  subtitle = "Average daily bikes, Mon–Sun, by season",
+  caption = paste(
+    "Each counter's full record (Jancarza: Oct–Nov 2026 only).",
+    "Spring: Mar–May, summer: Jun–Aug, autumn: Sep–Nov, winter: Dec–Feb.",
+    outage_note, approx_note, source_note, osm_note
+  )
+)
+map_labels <- list(labels_1, labels_3)
 
 p1 <- function(fmt) {
   lay <- map_layout(fmt, labels_1)
-  area <- inset_area(lay) |>
-    left_join(monthly |>
-                group_by(counter) |>
-                summarise(top = max(pretty(c(0, max(avg, na.rm = TRUE)), n = 3))),
-              by = "counter")
+  s <- lay$s
+  area <- inset_area(lay)
   lines <- monthly |>
     inner_join(area, by = "counter") |>
+    left_join(extremes, by = c("counter", "year")) |>
     mutate(x = px0 + (month - 1) / 11 * (px1 - px0),
-           y = py0 + avg / top * (py1 - py0),
-           colour = year_cols[as.character(year)],
-           size = if_else(year == last_year, 0.9, 0.4)) |>
-    arrange(year, counter, month)
+           y = y_at(avg, py0, py1),
+           layer = case_when(year == last_year ~ "current", !is.na(mark) ~ "extreme", TRUE ~ "other"),
+           colour = case_when(layer == "current" ~ year_cols[as.character(year)],
+                              mark == "high" ~ high_col,
+                              mark == "low" ~ low_col,
+                              TRUE ~ year_cols[as.character(year)]),
+           size = c(current = 0.55, extreme = 0.35, other = 0.2)[layer])
   june <- area |> mutate(x = px0 + 5 / 11 * (px1 - px0))
+  path <- function(which) {
+    geom_path(data = filter(lines, layer == which),
+              aes(x, y, group = interaction(counter, year), colour = colour, linewidth = size),
+              lineend = "round", linejoin = "round", na.rm = TRUE)
+  }
+
+  # Highest and lowest year, top left in each chart where Jan–Mar leave room.
+  marks <- extremes |>
+    inner_join(area, by = "counter") |>
+    arrange(counter, mark) |>
+    group_by(counter) |>
+    mutate(i = row_number()) |>
+    ungroup() |>
+    mutate(x = px0 + 0.01 * s,
+           y = py1 - 0.02 * s - (i - 0.5) * 0.062 * s,
+           colour = if_else(mark == "high", high_col, low_col))
+  # Change on last year, at the right of the counter's name.
+  change_lab <- change |>
+    inner_join(lay$insets, by = "counter") |>
+    mutate(x = xmax - 0.05 * s, y = ymax - 0.04 * s)
 
   keys <- bind_rows(
-    tibble(row = 1, kind = "ramp", colour = list(unname(year_cols)),
-           label = paste(years[1], "–", last_year)),
-    tibble(row = 2, kind = "tick", colour = list(vi_ink$grid), size = 0.5, label = "June"),
-    map_keys(vi_pal[["teal"]], first_row = 3.5)
+    tibble(row = 1, kind = "ramp", colour = list(unname(head(year_cols, -1))),
+           label = paste(years[1], "–", last_year - 1)),
+    tibble(row = 2:4, kind = "line", colour = list(year_cols[[as.character(last_year)]], high_col, low_col),
+           size = c(0.55, 0.35, 0.35),
+           label = c(as.character(last_year), "Highest year", "Lowest year")),
+    tibble(row = 5, kind = "text", colour = list(vi_ink$text), key = "\u00b1%",
+           label = paste("vs", last_year - 1)),
+    tibble(row = 6, kind = "tick", colour = list(vi_ink$grid), size = 0.5, label = "June"),
+    grid_key(7),
+    map_keys(route_col, first_row = 8.5)
   )
 
   p <- ggplot() +
-    base_map(vi_pal[["teal"]]) +
+    base_map(route_col) +
     inset_frames(lay) +
     geom_segment(data = june, aes(x, py0, xend = x, yend = py1),
                  colour = vi_ink$grid, linewidth = 0.3) +
     inset_axes(area) +
-    geom_path(data = lines, aes(x, y, group = interaction(counter, year),
-                                colour = colour, linewidth = size),
-              lineend = "round", linejoin = "round", na.rm = TRUE) +
+    path("other") +
+    path("extreme") +
+    path("current") +
+    geom_segment(data = marks, aes(x, y, xend = x + 0.05 * s, yend = y, colour = colour),
+                 linewidth = 0.5, lineend = "round") +
+    geom_text(data = marks, aes(x + 0.07 * s, y, label = year), hjust = 0, vjust = 0.5,
+              family = vi_font, size = pt(small_pt), colour = vi_ink$secondary) +
+    geom_text(data = change_lab, aes(x, y, label = label), hjust = 1, vjust = 1,
+              family = vi_font, size = pt(name_pt), colour = vi_ink$text) +
     counter_dots() +
     legend_block(lay, keys)
   finish_map(p, lay)
@@ -523,7 +653,7 @@ two_breaks <- function(lim) {
 }
 
 # Strip labels that run wider than `max_pt` break at the last hyphen or space.
-strip_pt <- 7
+strip_pt <- 6
 wrap_strip <- function(max_pt) {
   as_labeller(function(x) {
     w <- systemfonts::string_width(x, family = vi_font, size = strip_pt,
@@ -539,9 +669,9 @@ p2 <- function(fmt) {
   wide <- fmt == "16x9"
   ggplot(wx, aes(tmean, count)) +
     geom_point(size = 0.3, alpha = 0.3, stroke = 0, shape = 16, colour = vi_ink$muted) +
-    geom_line(data = fits, aes(colour = day), linewidth = 0.7, lineend = "round") +
+    geom_line(data = fits, aes(colour = day), linewidth = 0.5, lineend = "round") +
     geom_label(data = r_temp, aes(x = -Inf, y = Inf, label = sprintf("r = %.2f", r)),
-               inherit.aes = FALSE, hjust = -0.08, vjust = 1.15, size = pt(5.5),
+               inherit.aes = FALSE, hjust = -0.08, vjust = 1.15, size = pt(5),
                colour = vi_ink$secondary, fill = vi_ink$surface, family = vi_font,
                linewidth = 0, label.padding = unit(1.2, "pt")) +
     facet_wrap(~ counter, ncol = if (wide) 5 else 4, scales = "free_y",
@@ -550,7 +680,7 @@ p2 <- function(fmt) {
     scale_y_continuous(labels = lab_k, breaks = two_breaks,
                        limits = c(0, NA), expand = expansion(mult = c(0, 0.05))) +
     scale_colour_manual(name = NULL, values = day_cols,
-                        guide = guide_legend(override.aes = list(linewidth = 1))) +
+                        guide = guide_legend(override.aes = list(linewidth = 0.8))) +
     labs(
       title = "Wind cuts riding almost as much as rain",
       subtitle = "Daily bikes by mean daily temperature (°C)",
@@ -577,7 +707,7 @@ p2 <- function(fmt) {
       legend.position.inside = c(1, 0),
       legend.justification = c(1, 0),
       legend.direction = "vertical",
-      legend.text = element_text(size = 7),
+      legend.text = element_text(size = 6.5),
       legend.key.size = unit(9, "pt")
     )
 }
@@ -586,59 +716,36 @@ save_vi(p2, file.path(out_dir, "02-weather-and-traffic"))
 
 # ---- 3. Day of week by season -------------------------------------------------
 
-season_levels <- c("Spring", "Summer", "Autumn", "Winter")
-season_cols <- c(Spring = vi_pal[["teal"]], Summer = vi_pal[["ochre"]],
-                 Autumn = vi_pal[["red"]], Winter = vi_pal[["blue"]])
-weekend_tint <- 0.55
+# One blue, shaded by season: winter lightest, summer darkest. Weekends one
+# step lighter than their season's weekdays.
+season_cols <- c(Spring = vi_seq[["500"]], Summer = vi_seq[["700"]],
+                 Autumn = vi_seq[["400"]], Winter = vi_seq[["300"]])
+weekend_cols <- c(Spring = vi_seq[["400"]], Summer = vi_seq[["600"]],
+                  Autumn = vi_seq[["300"]], Winter = vi_seq[["200"]])
 
-weekly <- counts |>
-  mutate(
-    season = factor(case_when(
-      month %in% 3:5  ~ "Spring",
-      month %in% 6:8  ~ "Summer",
-      month %in% 9:11 ~ "Autumn",
-      TRUE            ~ "Winter"
-    ), levels = season_levels),
-    wday = wday(date, week_start = 1)
-  ) |>
-  group_by(counter, season, wday) |>
-  summarise(avg = mean(count), .groups = "drop") |>
+weekly <- weekly |>
   # a slot per day and a blank slot between seasons: 31 slots
   mutate(pos = (as.integer(season) - 1) * 8 + wday,
-         colour = if_else(wday >= 6, tint(season_cols[as.character(season)], weekend_tint),
-                          unname(season_cols[as.character(season)])))
-
-labels_3 <- labs(
-  title = "Weekends belong to the riverside routes",
-  subtitle = "Average daily bikes, Mon–Sun, by season",
-  caption = paste(
-    "Each counter's full record (Jancarza: Oct–Nov 2026 only).",
-    "Spring: Mar–May, summer: Jun–Aug, autumn: Sep–Nov, winter: Dec–Feb.",
-    outage_note, approx_note, source_note, osm_note
-  )
-)
+         colour = unname(if_else(wday >= 6, weekend_cols[as.character(season)],
+                                 season_cols[as.character(season)])))
 
 p3 <- function(fmt) {
   lay <- map_layout(fmt, labels_3)
-  area <- inset_area(lay) |>
-    left_join(weekly |>
-                group_by(counter) |>
-                summarise(top = max(pretty(c(0, max(avg)), n = 3))),
-              by = "counter")
+  area <- inset_area(lay)
   bars <- weekly |>
     inner_join(area, by = "counter") |>
     mutate(u = (px1 - px0) / 31,
            xmin = px0 + (pos - 1) * u + 0.1 * u,
            xmax = px0 + pos * u - 0.1 * u,
            ymin = py0,
-           ymax = py0 + avg / top * (py1 - py0))
+           ymax = y_at(avg, py0, py1))
 
   keys <- bind_rows(
-    tibble(row = 1:4, kind = "swatch", colour = as.list(unname(season_cols)),
+    tibble(row = 1:4, kind = "pair",
+           colour = Map(c, unname(season_cols), unname(weekend_cols)),
            label = season_levels),
-    tibble(row = 5:6, kind = "swatch",
-           colour = list(vi_ink$secondary, tint(vi_ink$secondary, weekend_tint)),
-           label = c("Mon–Fri", "Sat–Sun")),
+    tibble(row = 5, kind = "text", colour = list(vi_ink$text), key = "", label = "Lighter: Sat–Sun"),
+    grid_key(6),
     map_keys(NULL, first_row = 7.5)
   )
 

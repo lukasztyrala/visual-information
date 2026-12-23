@@ -5,7 +5,7 @@ day of the week shape riding past them.
 
 ### Counters and years
 
-![Riding peaks in June at 17 of 18 counters: map of Kraków with its bike routes and 20 bike counters, each linked to a small chart of average daily bikes per month, one line per year from 2016 to 2026](output/01-counters-by-year-16x9.png)
+![Riding peaks in June at 17 of 18 counters: map of Kraków with its bike routes and 20 bike counters, each linked to a small chart of average daily bikes per month on one shared scale, one line per year from 2016 to 2026, with 2026 in dark blue, each counter's highest and lowest year marked, and 2026's change on 2025](output/01-counters-by-year-16x9.png)
 <sub>Vertical 9:16: [01-counters-by-year-9x16.png](output/01-counters-by-year-9x16.png)</sub>
 
 ### Weather
@@ -15,7 +15,7 @@ day of the week shape riding past them.
 
 ### Day of week by season
 
-![Weekends belong to the riverside routes: map of Kraków with 20 bike counters, each linked to a bar chart of average daily bikes Monday to Sunday in each season](output/03-weekdays-by-season-16x9.png)
+![Weekends belong to the riverside routes: map of Kraków with 20 bike counters, each linked to a bar chart of average daily bikes Monday to Sunday in each season, in shades of blue on the same scale as the first map](output/03-weekdays-by-season-16x9.png)
 <sub>Vertical 9:16: [03-weekdays-by-season-9x16.png](output/03-weekdays-by-season-9x16.png)</sub>
 
 ## Run
@@ -65,8 +65,15 @@ zero days; the cause (works or a partial sensor fault) is unknown, so it is
 kept. Bike routes are OSM cycleways, designated bike paths and roads with cycle
 lanes or tracks. The small charts sit in a grid over the map; each is assigned
 to a slot by the shortest total leader length (lpSolve), then adjusted so no
-leader crosses another or runs under another chart. Seasons are
-meteorological: spring is Mar–May.</sub>
+leader crosses another or runs under another chart. Both maps share one layout
+and one y scale (0 to 4,100 bikes a day), so the busiest and quietest counters
+compare directly; Brożka and Jancarza, under 300 a day, sit near the baseline.
+The 2026 change on 2025 sums the months both years have (6 or more; 10 or 11
+here). The highest and lowest year compare each month with that month's
+average over all years, so a year missing a month still ranks fairly; only
+years with 9 or more months and counters with 3 or more such years are
+marked, and the current year is not marked again. Seasons are meteorological:
+spring is Mar–May.</sub>
 
 ---
 
