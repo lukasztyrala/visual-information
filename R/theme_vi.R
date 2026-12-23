@@ -9,7 +9,7 @@
 #            vi_ink (surface + text + chrome), vi_mark (mark sizes), vi_font
 #   theme    theme_vi(): also sets ggplot's default palettes and geom font/colours
 #   scales   scale_colour_vi(), scale_fill_vi(), *_vi_seq(), scale_fill_vi_div()
-#   export   save_vi(): ragg PNG with the repository footer
+#   export   save_vi(): 16:9 + 9:16 ragg PNGs with the repository footer
 #
 # Colour tokens come from lukasztyrala.pl (src/styles/main.css): paper, ink,
 # muted, navy, link, link-soft, love, slate. Chart colours keep each token's hue,
@@ -23,9 +23,14 @@
 # alias because a system copy (if any) may lack some of the four styles.
 vi_font <- "vi-quattro"
 
+# Noto Sans Symbols 2 (SIL OFL 1.1) supplies the footer icons (✏︎ ❋), which
+# Quattro doesn't have.
+vi_font_symbols <- "vi-symbols"
+
 local({
   dir <- here::here("fonts", "iA-Writer-Quattro")
-  if (!vi_font %in% systemfonts::registry_fonts()$family) {
+  registered <- systemfonts::registry_fonts()$family
+  if (!vi_font %in% registered) {
     systemfonts::register_font(
       name       = vi_font,
       plain      = file.path(dir, "iAWriterQuattroS-Regular.ttf"),
@@ -34,18 +39,26 @@ local({
       bolditalic = file.path(dir, "iAWriterQuattroS-BoldItalic.ttf")
     )
   }
+  if (!vi_font_symbols %in% registered) {
+    systemfonts::register_font(
+      name  = vi_font_symbols,
+      plain = here::here("fonts", "Noto-Sans-Symbols-2", "NotoSansSymbols2-Regular.ttf")
+    )
+  }
 })
 
 # ---- Footer -----------------------------------------------------------------
 
-vi_footer <- c(
-  site = "lukasztyrala.pl",
-  repo = "github.com/lukasztyrala/visual-information"
+vi_footer <- list(
+  site = c(icon = "\u270F\uFE0E", text = "lukasztyrala.pl"),
+  repo = c(icon = "\u274B", text = "gh: lukasztyrala/visual-information")
 )
 
 # One-line version for outputs save_vi() doesn't draw (animations, HTML widgets):
 # add it to the caption, e.g. labs(caption = paste(source_note, vi_footer_text(), sep = "\n"))
-vi_footer_text <- function() paste(vi_footer, collapse = "  ·  ")
+vi_footer_text <- function() {
+  paste(vapply(vi_footer, paste, character(1), collapse = " "), collapse = "  ·  ")
+}
 
 # ---- Styles -----------------------------------------------------------------
 
@@ -171,17 +184,18 @@ theme_vi <- function(base_size = 12, base_family = vi_font, grid = c("y", "x", "
       plot.background    = ggplot2::element_rect(fill = vi_ink$surface, colour = NA),
       panel.background   = ggplot2::element_rect(fill = vi_ink$surface, colour = NA),
       text               = ggplot2::element_text(colour = vi_ink$text),
+      # save_vi() wraps title, subtitle and caption to the image width.
       plot.title         = ggplot2::element_text(size = ggplot2::rel(1.25), face = "bold",
+                                                 lineheight = 1.1,
                                                  margin = ggplot2::margin(b = 4)),
-      # Keep the subtitle to one line (use "\n" if it must break).
       plot.subtitle      = ggplot2::element_text(colour = vi_ink$secondary,
                                                  lineheight = 1.2,
                                                  margin = ggplot2::margin(b = 12)),
-      # The caption wraps to the plot width automatically (ggtext text box,
-      # which also accepts **markdown** and <span> styling).
-      plot.caption       = ggtext::element_textbox_simple(
-                             colour = vi_ink$secondary, size = ggplot2::rel(0.75),
-                             lineheight = 1.25, margin = ggplot2::margin(t = 12)),
+      # Sources and data details: small but readable.
+      plot.caption       = ggplot2::element_text(colour = vi_ink$secondary,
+                                                 size = ggplot2::rel(0.67), hjust = 0,
+                                                 lineheight = 1.25,
+                                                 margin = ggplot2::margin(t = 12)),
       plot.title.position   = "plot",
       plot.caption.position = "plot",
       axis.text          = ggplot2::element_text(colour = vi_ink$secondary),
@@ -236,41 +250,131 @@ scale_colour_vi_div <- function(midpoint = 0, ...) {
 
 # ---- Export -----------------------------------------------------------------
 
-# Draws the footer band: a hairline rule, the website on the left and the
-# repository on the right, in the style's footer ink.
-.vi_draw_footer <- function(left = 16, right = 20) {
+# Every chart is rendered in both formats: 1920 x 1080 (16:9) and 1080 x 1920
+# (9:16). At 240 dpi, 1920 px = 8 in, so text sizes match an 8 in wide chart.
+vi_formats <- list(
+  "16x9" = c(width = 1920, height = 1080),
+  "9x16" = c(width = 1080, height = 1920)
+)
+vi_dpi <- 240
+
+# Greedy word wrap measured with the chart font, so text never runs off the image.
+.vi_wrap <- function(text, size, bold = FALSE, max_pt) {
+  if (!is.character(text) || length(text) != 1 || !nzchar(text)) return(text)
+  wrap_par <- function(par) {
+    words <- strsplit(par, " ", fixed = TRUE)[[1]]
+    lines <- character()
+    cur <- ""
+    for (w in words) {
+      cand <- if (nzchar(cur)) paste(cur, w) else w
+      wd <- systemfonts::string_width(cand, family = vi_font, bold = bold, size = size)
+      if (nzchar(cur) && wd > max_pt) {
+        lines <- c(lines, cur)
+        cur <- w
+      } else {
+        cur <- cand
+      }
+    }
+    paste(c(lines, cur), collapse = "\n")
+  }
+  pars <- strsplit(text, "\n", fixed = TRUE)[[1]]
+  paste(vapply(pars, wrap_par, character(1)), collapse = "\n")
+}
+
+# Wraps title, subtitle and caption of a ggplot or patchwork to max_pt.
+.vi_wrap_labels <- function(plot, max_pt) {
+  th <- tryCatch(ggplot2::complete_theme(plot$theme), error = function(e) theme_vi())
+  size_of <- function(el, fallback) {
+    v <- tryCatch(ggplot2::calc_element(el, th)$size, error = function(e) NULL)
+    if (is.numeric(v)) v else fallback
+  }
+  spec <- list(
+    title    = list(size = size_of("plot.title", 15), bold = TRUE),
+    subtitle = list(size = size_of("plot.subtitle", 12), bold = FALSE),
+    caption  = list(size = size_of("plot.caption", 8), bold = FALSE)
+  )
+  if (inherits(plot, "patchwork")) {
+    for (k in names(spec)) {
+      plot$patches$annotation[[k]] <- .vi_wrap(plot$patches$annotation[[k]],
+                                               spec[[k]]$size, spec[[k]]$bold, max_pt)
+    }
+    return(plot)
+  }
+  labs_now <- ggplot2::get_labs(plot)
+  new <- list()
+  for (k in names(spec)) {
+    if (is.character(labs_now[[k]])) {
+      new[[k]] <- .vi_wrap(labs_now[[k]], spec[[k]]$size, spec[[k]]$bold, max_pt)
+    }
+  }
+  if (length(new)) plot <- plot + do.call(ggplot2::labs, new)
+  plot
+}
+
+# Draws the footer band: a hairline rule, then ✏︎ website on the left and
+# ❋ repository on the right, small, in the style's footer ink.
+.vi_draw_footer <- function(left = 16, right = 20, size = 7.5) {
   pad_l <- grid::unit(left, "pt")
   pad_r <- grid::unit(1, "npc") - grid::unit(right, "pt")
-  gp <- grid::gpar(fontfamily = vi_font, fontface = "italic", fontsize = 8.5,
-                   col = vi_ink$footer)
+  gap <- grid::unit(size * 0.45, "pt")
+  gp_text <- grid::gpar(fontfamily = vi_font, fontface = "italic", fontsize = size,
+                        col = vi_ink$footer)
+  gp_icon <- grid::gpar(fontfamily = vi_font_symbols, fontsize = size, col = vi_ink$footer)
+  icon <- function(x) gsub("\uFE0E", "", x, fixed = TRUE)
+
   grid::grid.segments(x0 = pad_l, x1 = pad_r, y0 = grid::unit(1, "npc"),
                       y1 = grid::unit(1, "npc"),
                       gp = grid::gpar(col = vi_ink$grid, lwd = 0.75))
-  grid::grid.text(vi_footer[["site"]], x = pad_l, y = 0.5, just = "left", gp = gp)
-  grid::grid.text(vi_footer[["repo"]], x = pad_r, y = 0.5, just = "right", gp = gp)
+
+  site_icon <- grid::textGrob(icon(vi_footer$site[["icon"]]), x = pad_l, y = 0.5,
+                              just = "left", gp = gp_icon)
+  grid::grid.draw(site_icon)
+  grid::grid.text(vi_footer$site[["text"]], x = pad_l + grid::grobWidth(site_icon) + gap,
+                  y = 0.5, just = "left", gp = gp_text)
+
+  repo_text <- grid::textGrob(vi_footer$repo[["text"]], x = pad_r, y = 0.5,
+                              just = "right", gp = gp_text)
+  grid::grid.draw(repo_text)
+  grid::grid.text(icon(vi_footer$repo[["icon"]]), x = pad_r - grid::grobWidth(repo_text) - gap,
+                  y = 0.5, just = "right", gp = gp_icon)
 }
 
-# Saves a PNG with ragg (crisp text, consistent across platforms), with the
-# repository footer under the chart. 8 x 5 in at 200 dpi = 1600 x 1000 px,
-# sharp when GitHub shows it ~800 px wide. Works for ggplot and patchwork.
-save_vi <- function(plot, path, width = 8, height = 5, dpi = 200, footer = TRUE) {
-  dir.create(dirname(path), recursive = TRUE, showWarnings = FALSE)
-  ragg::agg_png(path, width = width, height = height, units = "in", res = dpi,
+.vi_render <- function(plot, file, width_in, height_in, dpi, footer) {
+  ragg::agg_png(file, width = width_in, height = height_in, units = "in", res = dpi,
                 background = vi_ink$surface)
   on.exit(grDevices::dev.off(), add = TRUE)
-
   if (!footer) {
     print(plot)
-  } else {
-    band <- grid::unit(0.36, "in")
-    grid::grid.newpage()
-    grid::pushViewport(grid::viewport(layout = grid::grid.layout(
-      2, 1, heights = grid::unit.c(grid::unit(1, "null"), band)
-    )))
-    print(plot, vp = grid::viewport(layout.pos.row = 1, layout.pos.col = 1), newpage = FALSE)
-    grid::pushViewport(grid::viewport(layout.pos.row = 2, layout.pos.col = 1))
-    .vi_draw_footer()
+    return(invisible(file))
   }
-  message("Saved ", path)
-  invisible(path)
+  grid::grid.newpage()
+  grid::pushViewport(grid::viewport(layout = grid::grid.layout(
+    2, 1, heights = grid::unit.c(grid::unit(1, "null"), grid::unit(0.3, "in"))
+  )))
+  print(plot, vp = grid::viewport(layout.pos.row = 1, layout.pos.col = 1), newpage = FALSE)
+  grid::pushViewport(grid::viewport(layout.pos.row = 2, layout.pos.col = 1))
+  .vi_draw_footer()
+  invisible(file)
+}
+
+# Saves a chart as ragg PNGs with the repository footer, once per format:
+#   save_vi(p, file.path(out_dir, "01-name"))
+#   -> 01-name-16x9.png (1920 x 1080) and 01-name-9x16.png (1080 x 1920)
+# `plot` is a ggplot or patchwork object, or a function(fmt) returning one, for
+# layouts that differ by format (fmt is "16x9" or "9x16"). Title, subtitle and
+# caption are wrapped to the image width automatically.
+save_vi <- function(plot, path, formats = names(vi_formats), dpi = vi_dpi, footer = TRUE) {
+  stem <- sub("\\.png$", "", path)
+  dir.create(dirname(stem), recursive = TRUE, showWarnings = FALSE)
+  files <- character()
+  for (fmt in formats) {
+    px <- vi_formats[[fmt]]
+    p <- if (is.function(plot)) plot(fmt) else plot
+    p <- .vi_wrap_labels(p, max_pt = px[["width"]] / dpi * 72 - 40)
+    file <- paste0(stem, "-", fmt, ".png")
+    .vi_render(p, file, px[["width"]] / dpi, px[["height"]] / dpi, dpi, footer)
+    message("Saved ", file)
+    files <- c(files, file)
+  }
+  invisible(files)
 }

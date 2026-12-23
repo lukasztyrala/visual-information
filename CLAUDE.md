@@ -19,15 +19,17 @@ whole repo. Charts carry the visual identity of
     and the credit footer
   - `analysis.R`: the single entry point; it produces every file in `output/`
   - `data/`: raw input files, only when the data doesn't come from a package
-  - `output/`: rendered charts named `NN-what-it-shows.png`
+  - `output/`: rendered charts, each in two formats:
+    `NN-what-it-shows-16x9.png` and `NN-what-it-shows-9x16.png`
 - Shared code lives in `R/`:
   - `theme_vi.R`: styles, theme, scales, footer, `save_vi()`. Don't add
     project-specific helpers here.
   - `packages.R`: the package toolkit. Never sourced; renv reads it.
   - `style_preview.R`: renders `docs/styles/*.png`. Re-run it after any
     change to `theme_vi.R`.
-- `fonts/iA-Writer-Quattro/` holds the chart font (SIL OFL). Keep its
-  `LICENSE.md` next to the font files.
+- `fonts/` holds the chart font (iA Writer Quattro) and the footer icon font
+  (Noto Sans Symbols 2), both SIL OFL. Keep each licence next to its font
+  files.
 - `_template/` is the starting point for new projects. Keep it working and in
   step with these conventions.
 - `PROJECTS.md` is the index of all projects.
@@ -42,12 +44,20 @@ whole repo. Charts carry the visual identity of
    `renv::install("pkg")`, add it to `R/packages.R` with a short comment, add
    `library(pkg)` to the script, then run `renv::snapshot()`.
 5. Run `Rscript projects/NNN-short-slug/analysis.R` from the repo root.
-6. **Open every PNG and look at it.** Check for clipped text, overlapping
-   labels, wrong ordering, and that the footer is present before calling it
-   done.
-7. Fill in the project `README.md`: embed each chart with alt text, and keep
-   the footer that credits lukasztyrala.pl and links this repository.
-8. Add a row to `PROJECTS.md`: number, linked title, one-line summary, data,
+6. **Open every PNG, both formats, and look at it.** Check for clipped text,
+   overlapping labels, wrong ordering, and that the footer is present before
+   calling it done.
+7. **If a chart doesn't fit one of the formats, ask the user what to do
+   before working around it.** That covers too many rows or categories for
+   1080 px of height, or labels that can't fit 1080 px of width. Offer
+   options: split the chart, show the top N, facet, or a different form.
+8. Fill in the project `README.md`:
+   - Keep the intro brief.
+   - Embed the 16:9 image with alt text and link the 9:16 version under it.
+   - Put data details in the small `<sub>` block.
+   - Keep the footer that credits ✏︎ lukasztyrala.pl and
+     ❋ gh: lukasztyrala/visual-information.
+9. Add a row to `PROJECTS.md`: number, linked title, one-line summary, data,
    status, date added (YYYY-MM-DD).
 
 ## Code conventions
@@ -57,12 +67,15 @@ whole repo. Charts carry the visual identity of
 - Start each script with `source(here::here("R", "theme_vi.R"))`. If you want
   a style other than `paper`, call `vi_style("card" | "navy" | "neutral")`
   before building any plot.
-- Save every chart with `save_vi()`:
-  - It is a ragg PNG with the repository footer. Never turn the footer off for
+- Save every chart with `save_vi(plot, file.path(out_dir, "NN-name"))`:
+  - It writes 1920 × 1080 (`-16x9`) and 1080 × 1920 (`-9x16`) PNGs at
+    240 dpi, with the repository footer. Never turn the footer off for
     project outputs.
-  - The default size is 8 × 5 in at 200 dpi. Change `height` for tall charts
-    and keep `width = 8`.
-  - It accepts patchwork objects too.
+  - It wraps the title, subtitle and caption to the image width.
+  - It accepts patchwork objects. When the two formats need different
+    layouts (stacked panels, bar width, legend position, axis expansion for
+    labels), pass `function(fmt) ...` that returns the plot for `"16x9"` or
+    `"9x16"`.
 - For outputs that `save_vi()` doesn't make (gganimate GIFs, ggiraph or plotly
   HTML), put the credit in the caption with `vi_footer_text()`.
 - Use the native pipe `|>` and tidyverse verbs. Set seeds for anything random,
@@ -78,12 +91,13 @@ whole repo. Charts carry the visual identity of
 - **Pick the form for the job, before colour:** bars for magnitude, lines for
   trends, dumbbells for before → after. Use emphasis (`vi_ink$accent` for the
   story, `vi_ink$muted` for the rest) when one series is the story.
-- **Title, subtitle and caption:**
-  - The title states the finding.
-  - The subtitle says what is plotted and the units, on **one line**. Use
-    `\n` if it must break; it doesn't wrap by itself.
-  - The caption gives the source and any caveats. It wraps automatically and
-    accepts markdown. Escape literal `*`, `_` and `<`.
+- **Headers: key information only.**
+  - The title is the finding in a few words, e.g. "Small cars go furthest".
+  - The subtitle is a brief note of what is plotted and the units, e.g.
+    "Average highway mpg by vehicle class".
+  - Don't use introductory sentences, and don't repeat what the axes say.
+- **Sources and data details go in the caption**, which theme_vi() renders
+  small (8 pt) but readable: source, years, sample notes, caveats.
 - **Colour by job.** Use the active style's tokens and never hard-code hex
   values in a project:
   - Categorical: `vi_pal` slots in order. Unscaled `colour`/`fill` mappings

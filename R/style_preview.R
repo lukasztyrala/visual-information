@@ -14,8 +14,8 @@ preview <- function(style) {
   n_cat <- min(length(vi_pal), 5)
 
   # Categorical: five economic series indexed 0-1, one colour each.
-  series <- c(pce = "Consumption", pop = "Population", psavert = "Savings rate",
-              uempmed = "Unemployment", unemploy = "Unemployed")
+  series <- c(pce = "Spending", pop = "Population", psavert = "Savings",
+              uempmed = "Job search", unemploy = "Unemployed")
   econ <- economics_long |>
     filter(variable %in% names(series)[seq_len(n_cat)]) |>
     mutate(variable = factor(series[as.character(variable)], levels = series))
@@ -23,7 +23,7 @@ preview <- function(style) {
   p_cat <- ggplot(econ, aes(date, value01, colour = variable)) +
     geom_line(linewidth = vi_mark$line) +
     scale_y_continuous(labels = scales::label_percent()) +
-    labs(title = "Categorical", subtitle = "vi_pal, slots in order",
+    labs(title = "Categorical", subtitle = "vi_pal",
          x = NULL, y = NULL, colour = NULL) +
     theme_vi(base_size = 10) +
     guides(colour = guide_legend(nrow = 2))
@@ -34,7 +34,7 @@ preview <- function(style) {
     scale_fill_vi_seq(guide = "none") +
     scale_x_continuous(expand = c(0, 0)) +
     scale_y_continuous(expand = c(0, 0)) +
-    labs(title = "Sequential", subtitle = "vi_seq, low to high",
+    labs(title = "Sequential", subtitle = "vi_seq",
          x = "Waiting time (min)", y = "Eruption (min)") +
     theme_vi(base_size = 10, grid = "none")
 
@@ -47,22 +47,25 @@ preview <- function(style) {
   p_div <- ggplot(gap, aes(diff, class, fill = side)) +
     geom_col(width = vi_mark$bar_width) +
     geom_vline(xintercept = 0, colour = vi_ink$axis, linewidth = vi_mark$hairline) +
+    scale_x_continuous(breaks = c(-5, 0, 5)) +
     scale_fill_manual(values = c(low = vi_div[["low"]], high = vi_div[["high"]]),
                       guide = "none") +
-    labs(title = "Diverging", subtitle = "vi_div poles around zero",
+    labs(title = "Diverging", subtitle = "vi_div",
          x = "Highway mpg vs average", y = NULL) +
     theme_vi(base_size = 10, grid = "x")
 
-  sheet <- (p_cat | p_seq | p_div) +
-    plot_annotation(
-      title = sprintf("Style: %s", style),
-      subtitle = sprintf("vi_style(\"%s\")", style),
-      caption = "Data: ggplot2 economics_long, faithfuld and mpg.",
+  # Side by side in 16:9, stacked in 9:16.
+  sheet <- function(fmt) {
+    panels <- if (fmt == "16x9") (p_cat | p_seq | p_div) else (p_cat / p_seq / p_div)
+    panels + plot_annotation(
+      title = sprintf("vi_style(\"%s\")", style),
+      caption = "Data: ggplot2 economics_long, faithfuld, mpg.",
       # inner plots already carry the side margins
       theme = theme_vi(base_size = 12) + theme(plot.margin = margin(16, 0, 8, 0))
     )
+  }
 
-  save_vi(sheet, file.path(out_dir, paste0(style, ".png")), width = 11, height = 4.6)
+  save_vi(sheet, file.path(out_dir, style))
 }
 
 for (s in names(vi_styles)) preview(s)

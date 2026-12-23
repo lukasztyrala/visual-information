@@ -1,34 +1,23 @@
-# NNN · Project title
+# NNN · Short title
 
-One or two sentences: what this project looks at and why.
-
-- **Question:** What should the charts answer?
-- **Data:** Source, coverage (time span, geography, rows), licence if relevant.
-- **Script:** [`analysis.R`](analysis.R)
-- **Packages:** ggplot2, ...
-
-## Charts
+One line: what this project shows.
 
 ### First chart
 
-One sentence on what the reader should take away.
-
-![Alt text describing the chart](output/01-first-chart.png)
+![Chart title, as alt text](output/01-first-chart-16x9.png)
+<sub>Vertical 9:16: [01-first-chart-9x16.png](output/01-first-chart-9x16.png)</sub>
 
 ## Run
-
-From the repository root:
 
 ```sh
 Rscript projects/NNN-short-slug/analysis.R
 ```
 
-## Notes
-
-- Caveats, data cleaning decisions, things to revisit.
+<sub>**Data:** source, coverage (time span, geography, rows), licence.
+**Packages:** ggplot2, … **Notes:** caveats and cleaning decisions.</sub>
 
 ---
 
-<sub>Part of [visual-information](https://github.com/lukasztyrala/visual-information),
-data visualization projects by [lukasztyrala.pl](https://lukasztyrala.pl/).
-Source: [`projects/NNN-short-slug`](https://github.com/lukasztyrala/visual-information/tree/main/projects/NNN-short-slug).</sub>
+<sub>✏︎ [lukasztyrala.pl](https://lukasztyrala.pl/) ·
+❋ [gh: lukasztyrala/visual-information](https://github.com/lukasztyrala/visual-information) ·
+[source](https://github.com/lukasztyrala/visual-information/tree/main/projects/NNN-short-slug)</sub>

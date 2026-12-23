@@ -25,10 +25,16 @@ vi_style("navy")                       # switch before building plots
 `theme_vi()`, the scales and `save_vi()` all read. Call it before you build any
 plots.
 
-![paper](docs/styles/paper.png)
-![card](docs/styles/card.png)
-![navy](docs/styles/navy.png)
-![neutral](docs/styles/neutral.png)
+![paper](docs/styles/paper-16x9.png)
+![card](docs/styles/card-16x9.png)
+![navy](docs/styles/navy-16x9.png)
+![neutral](docs/styles/neutral-16x9.png)
+
+<sub>Vertical 9:16 versions:
+[paper](docs/styles/paper-9x16.png) ·
+[card](docs/styles/card-9x16.png) ·
+[navy](docs/styles/navy-9x16.png) ·
+[neutral](docs/styles/neutral-9x16.png)</sub>
 
 To regenerate these previews, run `Rscript R/style_preview.R`.
 
@@ -115,18 +121,53 @@ with `#e7e5dc` in the middle. `navy` uses `#51a1d5` ↔ `#d5607b` with `#535c66`
 [iA Writer Quattro](https://github.com/iaolo/iA-Fonts) (SIL Open Font
 License 1.1). The static files ship in
 [`fonts/iA-Writer-Quattro/`](fonts/iA-Writer-Quattro/) with their licence.
+The footer icons, which Quattro lacks, come from
+[Noto Sans Symbols 2](https://github.com/notofonts/symbols) (SIL OFL 1.1),
+bundled in [`fonts/Noto-Sans-Symbols-2/`](fonts/Noto-Sans-Symbols-2/) and
+registered as `vi-symbols`.
 `theme_vi.R` registers them under the alias `vi-quattro`, so charts render the
 same on any machine without installing the font. Titles are bold, the footer
 is italic, and geom text such as labels and annotations uses the same family
 automatically.
 
+## Text
+
+| Element | Size (base 12 pt) | Content |
+|---------|-------------------|---------|
+| Title | 15 pt bold | The finding, key information only: a few words |
+| Subtitle | 12 pt | What is plotted and the units; brief |
+| Caption | 8 pt | Sources and data details: small but readable |
+| Footer | 7.5 pt italic | Added by `save_vi()` |
+
+`save_vi()` wraps the title, subtitle and caption to the image width, so the
+same plot works in both formats. Short headers rarely need to wrap.
+
+## Formats
+
+`save_vi(p, file.path(out_dir, "01-name"))` writes two PNGs at 240 dpi:
+
+| File | Size | Use |
+|------|------|-----|
+| `01-name-16x9.png` | 1920 × 1080 | READMEs, slides, the website |
+| `01-name-9x16.png` | 1080 × 1920 | Phones, stories, vertical posts |
+
+When a layout should differ by format, pass a function instead of a plot.
+For example, stacked panels in 9:16 or thinner bars in the tall layout:
+
+```r
+p <- function(fmt) ggplot(df, aes(x, y)) +
+  geom_col(width = if (fmt == "9x16") 0.3 else vi_mark$bar_width)
+save_vi(p, file.path(out_dir, "02-name"))
+```
+
 ## Footer
 
-`save_vi()` draws a footer under every PNG: a hairline rule, then
-`lukasztyrala.pl` on the left and
-`github.com/lukasztyrala/visual-information` on the right, in the style's
-footer ink. Use `save_vi(..., footer = FALSE)` only for images that are
-embedded somewhere that already credits the source.
+`save_vi()` draws a small footer under every PNG: a hairline rule, then
+**✏︎ lukasztyrala.pl** on the left and
+**❋ gh: lukasztyrala/visual-information** on the right, in 7.5 pt italic in
+the style's footer ink. Project READMEs end with the same credit line. Use
+`save_vi(..., footer = FALSE)` only for images that are embedded somewhere
+that already credits the source.
 
 `save_vi()` doesn't produce animations (gganimate) or HTML widgets (ggiraph,
 plotly). For those, add `vi_footer_text()` to the caption.

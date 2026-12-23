@@ -1,57 +1,37 @@
-# 001 · Fuel economy of US cars, 1999 vs 2008
+# 001 · Fuel economy, 1999 vs 2008
 
-Demo project for this repository. It uses the `mpg` dataset that ships with
-ggplot2 to show the standard project workflow: one script, shared styling,
-PNG output displayed below.
+Demo project: US highway fuel economy by engine size, class and maker.
 
-- **Question:** How does highway fuel economy vary with engine size, vehicle
-  class and model year?
-- **Data:** `ggplot2::mpg`, a subset of the EPA fuel economy data. 234 model
-  variants from 38 popular models, model years 1999 and 2008.
-- **Script:** [`analysis.R`](analysis.R)
-- **Packages:** ggplot2, dplyr, tidyr, forcats
+### Engine size
 
-## Charts
+![Bigger engine, lower mpg](output/01-engine-size-vs-highway-mpg-16x9.png)
+<sub>Vertical 9:16: [01-engine-size-vs-highway-mpg-9x16.png](output/01-engine-size-vs-highway-mpg-9x16.png)</sub>
 
-### Engine size vs highway mpg
+### Vehicle class
 
-Bigger engines go fewer miles per gallon. The Corvette breaks the pattern: it has
-a big engine but a light body.
+![Small cars go furthest](output/02-highway-mpg-by-class-16x9.png)
+<sub>Vertical 9:16: [02-highway-mpg-by-class-9x16.png](output/02-highway-mpg-by-class-9x16.png)</sub>
 
-![Highway mpg vs engine displacement](output/01-engine-size-vs-highway-mpg.png)
+### Manufacturers
 
-### Highway mpg by vehicle class
-
-Compact, subcompact and midsize cars average 27–28 mpg on the highway. SUVs
-and pickups average 17–18.
-
-![Average highway mpg by vehicle class](output/02-highway-mpg-by-class.png)
-
-### 1999 vs 2008 by manufacturer
-
-Most manufacturers gained a little between the two model years. Dodge, Jeep and
-Volkswagen lost ground.
-
-![Highway mpg by manufacturer, 1999 vs 2008](output/03-highway-mpg-1999-vs-2008.png)
+![12 of 15 makers improved by 2008](output/03-highway-mpg-1999-vs-2008-16x9.png)
+<sub>Vertical 9:16: [03-highway-mpg-1999-vs-2008-9x16.png](output/03-highway-mpg-1999-vs-2008-9x16.png)</sub>
 
 ## Run
-
-From the repository root:
 
 ```sh
 Rscript projects/001-fuel-economy/analysis.R
 ```
 
-## Notes
-
-- Averages are unweighted across model variants, not weighted by sales.
-- Land Rover, Lincoln and Mercury have only one or two variants per year, so
-  their changes are noisy.
-- The scatter plot jitters points slightly so that identical variants don't hide
-  each other.
+<sub>**Data:** `ggplot2::mpg`, a subset of EPA fuel economy data: 234 model
+variants of 38 popular models, model years 1999 and 2008. **Packages:**
+ggplot2, dplyr, tidyr, forcats. **Notes:** Averages are unweighted across
+model variants, not weighted by sales. Land Rover, Lincoln and Mercury have
+only one or two variants per year, so their changes are noisy. Scatter points
+are jittered slightly so identical variants stay visible.</sub>
 
 ---
 
-<sub>Part of [visual-information](https://github.com/lukasztyrala/visual-information),
-data visualization projects by [lukasztyrala.pl](https://lukasztyrala.pl/).
-Source: [`projects/001-fuel-economy`](https://github.com/lukasztyrala/visual-information/tree/main/projects/001-fuel-economy).</sub>
+<sub>✏︎ [lukasztyrala.pl](https://lukasztyrala.pl/) ·
+❋ [gh: lukasztyrala/visual-information](https://github.com/lukasztyrala/visual-information) ·
+[source](https://github.com/lukasztyrala/visual-information/tree/main/projects/001-fuel-economy)</sub>

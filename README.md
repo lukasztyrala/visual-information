@@ -6,7 +6,7 @@ script that produces its charts, and a README that shows them.
 
 **→ See [PROJECTS.md](PROJECTS.md) for the list of all projects.**
 
-![Example chart from project 001](projects/001-fuel-economy/output/01-engine-size-vs-highway-mpg.png)
+![Example chart from project 001](projects/001-fuel-economy/output/01-engine-size-vs-highway-mpg-16x9.png)
 
 ## Repository layout
 
@@ -19,7 +19,7 @@ script that produces its charts, and a README that shows them.
 │   ├── theme_vi.R         # shared theme, palettes, footer, save helper
 │   ├── style_preview.R    # renders docs/styles/*.png
 │   └── packages.R         # package toolkit (keeps renv.lock complete)
-├── fonts/                 # iA Writer Quattro (SIL OFL), used by all charts
+├── fonts/                 # iA Writer Quattro + Noto Sans Symbols 2 (SIL OFL)
 ├── docs/styles/           # style preview images
 ├── _template/             # copy this to start a new project
 ├── projects/
@@ -27,7 +27,7 @@ script that produces its charts, and a README that shows them.
 │       ├── README.md      # question, data, charts, notes
 │       ├── analysis.R     # produces everything in output/
 │       ├── data/          # raw input files (if not from a package)
-│       └── output/        # rendered charts (committed)
+│       └── output/        # NN-name-16x9.png + NN-name-9x16.png (committed)
 ├── renv.lock              # pinned package versions for the whole repo
 └── renv/                  # renv bootstrap (library itself is git-ignored)
 ```
@@ -56,7 +56,8 @@ Scripts are run from the repository root:
 Rscript projects/001-fuel-economy/analysis.R
 ```
 
-Each script writes its PNGs to its project's `output/` folder.
+Each chart is written to the project's `output/` folder twice: 1920 × 1080
+(16:9) and 1080 × 1920 (9:16).
 
 ## Start a new project
 
@@ -86,10 +87,14 @@ Quattro. Details are in [STYLE.md](STYLE.md).
 - **Palettes:** `vi_pal` (categorical), `vi_seq` (sequential) and `vi_div`
   (diverging). All were checked for colour-blind safety, with scales such as
   `scale_fill_vi()`, `scale_fill_vi_seq()` and `scale_fill_vi_div()`.
-- **Export:** `save_vi()` writes a ragg PNG with the footer *lukasztyrala.pl ·
-  github.com/lukasztyrala/visual-information* under every chart.
+- **Export:** `save_vi()` writes every chart as 1920 × 1080 (16:9) and
+  1080 × 1920 (9:16) PNGs. It wraps the title, subtitle and caption to fit,
+  and adds a small footer: *✏︎ lukasztyrala.pl* and
+  *❋ gh: lukasztyrala/visual-information*.
+- **Text:** short headers with key information only; sources and data details
+  in a small caption.
 
-![paper style preview](docs/styles/paper.png)
+![paper style preview](docs/styles/paper-16x9.png)
 
 ## Package toolkit
 
@@ -107,5 +112,5 @@ These are pinned in `renv.lock` and listed with notes in
 
 ---
 
-<sub>Charts and code by [lukasztyrala.pl](https://lukasztyrala.pl/) ·
-[github.com/lukasztyrala/visual-information](https://github.com/lukasztyrala/visual-information)</sub>
+<sub>✏︎ [lukasztyrala.pl](https://lukasztyrala.pl/) ·
+❋ [gh: lukasztyrala/visual-information](https://github.com/lukasztyrala/visual-information)</sub>

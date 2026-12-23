@@ -25,11 +25,13 @@ p1 <- ggplot(df, aes(displ, hwy)) +
   geom_point(shape = 21, size = vi_mark$point, stroke = vi_mark$ring,
              fill = vi_pal[["blue"]], colour = vi_ink$surface) +
   labs(
-    title = "A title that states the finding",
-    subtitle = "What is plotted, and the units",
+    title = "Short finding",           # key information only
+    subtitle = "What is plotted, units",
     x = "X axis", y = "Y axis",
-    caption = source_note
+    caption = source_note              # sources and data details go here (small)
   ) +
   theme_vi(grid = "both")
 
-save_vi(p1, file.path(out_dir, "01-first-chart.png"))
+# Writes 01-first-chart-16x9.png and 01-first-chart-9x16.png. Pass a
+# function(fmt) instead of a plot if the layouts need to differ.
+save_vi(p1, file.path(out_dir, "01-first-chart"))
